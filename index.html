@@ -7,6 +7,8 @@
   <title>English Language Lab</title>
   <link rel="stylesheet" href="./apps/j3-demonstrator/style.css">
   <script type="module" src="./apps/j3-demonstrator/main.js"></script>
+  <link rel="stylesheet" href="./apps/j3-demonstrator/workspace.css?v=3">
+  <script type="module" src="./apps/j3-demonstrator/workspace.js?v=3"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to learning activities</a>
@@ -14,23 +16,46 @@
     <strong class="wordmark"><span aria-hidden="true">◈</span> English Language Lab</strong>
     <p class="privacy"><span aria-hidden="true"></span> AUDIO STAYS ON THIS DEVICE</p>
   </header>
-  <div class="hero">
-    <div><h1>Listen closely.<br><em>Speak clearly.</em></h1>
-    <p>Hear sound contrasts, check what you understood and listen back to your own English.</p></div>
-    <div class="signal-art" aria-hidden="true"><div class="signal-ring"></div><div class="signal-bars">
-      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-    </div></div>
-  </div>
-  <nav class="lab-nav" aria-label="Laboratory sections">
-    <a href="#learning-path">Learning path</a><a href="#phonetics">Phonetics</a><a href="#listening">Listening</a>
-    <a href="#shadowing">Shadowing</a><a href="#certification">Certifications</a><a href="#progress-panel">Progress</a>
-    <a href="#teacher-panel">Teacher Studio</a>
-  </nav>
+  <div class="app-shell">
+  <aside class="sidebar">
+    <div class="sidebar-title">THE LANGUAGE LAB <small>WORKSPACE / RC2.1</small></div>
+    <nav class="lab-nav" aria-label="Laboratory sections">
+    <a href="#home" data-view="home"><span class="nav-index">01</span>Overview</a>
+<a href="#learning-path" data-view="learning-path"><span class="nav-index">02</span>Learning path</a>
+<a href="#practice-workspace" data-view="practice-workspace"><span class="nav-index">03</span>Practice</a>
+<a href="#phonetics" data-view="phonetics"><span class="nav-index">04</span>Phonetics</a>
+<a href="#listening" data-view="listening"><span class="nav-index">05</span>Listening</a>
+<a href="#shadowing" data-view="shadowing"><span class="nav-index">06</span>Shadowing</a>
+<a href="#certification" data-view="certification"><span class="nav-index">07</span>Certifications</a>
+<a href="#progress-panel" data-view="progress-panel"><span class="nav-index">08</span>Progress</a>
+<a href="#teacher-panel" data-view="teacher-panel"><span class="nav-index">09</span>Teacher Studio</a>
+    </nav>
+    <div class="sidebar-note">GENERAL ENGLISH · A2–C1<br>Formative practice only</div>
+  </aside>
   <main id="main">
+    <section id="home" class="overview" aria-labelledby="home-heading">
+      <div class="dashboard-kicker">YOUR LANGUAGE WORKSPACE <span>RC2.1</span></div>
+      <div class="hero">
+        <div><p class="eyebrow">LISTEN / EXPLORE / PRACTISE</p><h1 id="home-heading">Listen closely.<br><em>Speak clearly.</em></h1>
+        <p>Explore English sounds, train your ear and build confidence at your own pace.</p>
+        <a class="action-link" href="#learning-path">Start your learning path <span aria-hidden="true">→</span></a></div>
+        <div class="signal-art" aria-hidden="true"><div class="signal-ring"></div><div class="signal-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="signal-label">ILLUSTRATIVE SOUND WAVE</span></div>
+      </div>
+      <h2>Choose your lab</h2>
+      <div class="module-grid">
+      <a class="module-tile" href="#practice-workspace"><span class="tile-kicker">01 / PRACTISE</span><strong>Interactive practice</strong><span>Listen, respond and review your answers.</span><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="module-tile" href="#phonetics"><span class="tile-kicker">02 / SOUND</span><strong>Phonetics Lab</strong><span>Explore contrasts and articulation.</span><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="module-tile" href="#listening"><span class="tile-kicker">03 / UNDERSTAND</span><strong>Listening Lab</strong><span>Train comprehension and connected speech.</span><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="module-tile" href="#shadowing"><span class="tile-kicker">04 / SPEAK</span><strong>Shadowing Lab</strong><span>Listen, repeat and compare recordings.</span><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="module-tile" href="#certification"><span class="tile-kicker">05 / PREPARE</span><strong>Certification Lab</strong><span>TOEIC · TOEFL · Cambridge · CLES.</span><span class="tile-arrow" aria-hidden="true">↗</span></a>
+<a class="module-tile" href="#progress-panel"><span class="tile-kicker">06 / REFLECT</span><strong>My progress</strong><span>Review local learning evidence.</span><span class="tile-arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <p class="formative-note">Independent formative practice. Working-level recommendations are indicative, not official language certification.</p>
+    </section>
     <section id="learning-path" aria-labelledby="adaptive-heading">
       <h2 id="adaptive-heading">Learning path</h2><div id="adaptive-path"></div>
     </section>
-    <section class="practice" aria-labelledby="practice-heading">
+    <section id="practice-workspace" class="practice" aria-labelledby="practice-heading">
       <h2 id="practice-heading">Practice</h2>
       <p>Independent practice. This application does not provide a secure examination environment.</p>
       <label for="activity">Activity</label><select id="activity"></select>
@@ -83,6 +108,7 @@
       <details><summary>Open local authoring</summary><div id="teacher-studio"></div></details>
     </section>
   </main>
+  </div>
   <script type="module" src="./apps/j3-demonstrator/teacher.js"></script>
 </body>
 </html>
