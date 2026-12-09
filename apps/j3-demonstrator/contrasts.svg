@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" aria-labelledby="title" role="img">
+<title id="title">Schematic English sound contrasts</title>
+<rect width="640" height="290" fill="#f3ead6"/>
+<g fill="#282326" font-family="Georgia, serif" font-size="21">
+<text x="22" y="34">Think / this</text><text x="341" y="34">Fan / van</text>
+<text x="22" y="174">Ship / sheep</text><text x="341" y="174">Record</text>
+</g>
+<g fill="none" stroke="#483447" stroke-width="4" stroke-linecap="round">
+<path d="M37 67 Q118 38 187 68 l17 9 -3 13 m-156 30 Q110 72 192 93" />
+<path d="M351 65 Q414 51 472 66 l10 21 m-122 30 Q420 119 480 85" />
+<path d="M40 251 Q89 205 201 213 M46 253 Q125 231 204 225" />
+<path d="M354 223 h92 m18 0 h69 M354 255 h69 m18 0 h92" />
+</g>
+<g fill="#96406c"><circle cx="200" cy="90" r="6"/><circle cx="480" cy="86" r="6"/><circle cx="116" cy="219" r="6"/><circle cx="139" cy="240" r="6"/><circle cx="390" cy="212" r="8"/><circle cx="486" cy="244" r="8"/></g>
+<path d="M320 10v270M10 144h620" stroke="#c7b394"/>
+</svg>

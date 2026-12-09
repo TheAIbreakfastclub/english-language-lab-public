@@ -1,0 +1,163 @@
+{
+  "cert-turn-1": {
+    "file": "cert-turn-1.wav",
+    "script": "Would you rather pick up the keys now or after lunch?",
+    "sha256": "498a925213c3c56298c89157b94f100685d80f60ec9bee1bed576a5a3ad199ca",
+    "rateHz": 16000,
+    "durationSeconds": 3.155
+  },
+  "cert-visit-1": {
+    "file": "cert-visit-1.wav",
+    "script": "A visitor asks whether the beginner class is still in Room Four. The receptionist says it has moved to Room Six because the projector is broken. The class still begins at half past two.",
+    "sha256": "c32d018e1e180f7877d82bfe9d0547d4c215fb7bfdc7101cb2d0ee1985c57a4d",
+    "rateHz": 16000,
+    "durationSeconds": 10.07
+  },
+  "cert-closing-1": {
+    "file": "cert-closing-1.wav",
+    "script": "The building will close at five today. Anyone booked for an evening class should use the side entrance, where a volunteer will check names. The main desk will reopen tomorrow morning.",
+    "sha256": "f0981d35417539ec182a66d6c5f066f0a4fc2f6e2a995bccaadd550592008b75",
+    "rateHz": 16000,
+    "durationSeconds": 10.13
+  },
+  "cert-reply-1": {
+    "file": "cert-reply-1.wav",
+    "script": "I can meet Thursday after lunch, but I need to be back by three. Could we meet near the station?",
+    "sha256": "41cab3af958be689d49c098ef465a4e851057fd07274e092d1fec324f5f8c425",
+    "rateHz": 16000,
+    "durationSeconds": 5.625
+  },
+  "cert-listen-choose-1": {
+    "file": "cert-listen-choose-1.wav",
+    "script": "Do we need to bring our own gloves to the garden?",
+    "sha256": "613430fd67863aac38b0f1d5eb5f0ab6d0a06df1e95634314ff9d7d4cabcdb03",
+    "rateHz": 16000,
+    "durationSeconds": 2.665
+  },
+  "cert-announce-1": {
+    "file": "cert-announce-1.wav",
+    "script": "On Saturday, the garden group will meet indoors if it rains. The seed exchange will happen either way. Check the notice board by the entrance for the room number.",
+    "sha256": "3648da8f08f22739420e31f3246c039da80f08b20f9ba1ea2351fc8c3f985834",
+    "rateHz": 16000,
+    "durationSeconds": 9.065
+  },
+  "cert-repeat-1": {
+    "file": "cert-repeat-1.wav",
+    "script": "Please put the empty seed trays beside the small table.",
+    "sha256": "650fd23e67584979286887d6d5b482a7b333559480cffdf5ba8ace7561ef073c",
+    "rateHz": 16000,
+    "durationSeconds": 3.575
+  },
+  "cert-interview-1": {
+    "file": "cert-interview-1.wav",
+    "script": "Tell us about a place where people in your neighbourhood can spend time outdoors.",
+    "sha256": "3d99550ca84d13ead011f37621e1a67c507de84402cc7f17f1043821744459db",
+    "rateHz": 16000,
+    "durationSeconds": 4.715
+  },
+  "cert-key-1": {
+    "file": "cert-key-1.wav",
+    "script": "Your scarf is at the station desk. It is blue and has white stripes. You can collect it before five.",
+    "sha256": "5e67e2f77365c52ab4f2615b1987bdb612dfe83db1128f02d8c90bee2beeae2e",
+    "rateHz": 16000,
+    "durationSeconds": 5.975
+  },
+  "cert-preliminary-1": {
+    "file": "cert-preliminary-1.wav",
+    "script": "We used to meet on Wednesday. This week the talk will be on Thursday. Enter through the garden gate because the main door is being painted.",
+    "sha256": "93fc6ac25a456e55ef0696d079e2191147a233009ece62b0d9882aff0443fe34",
+    "rateHz": 16000,
+    "durationSeconds": 7.48
+  },
+  "cert-cles-b1-1": {
+    "file": "cert-cles-b1-1.wav",
+    "script": "The park organiser says the covered space is only available after four, and rain is likely in the afternoon.",
+    "sha256": "bb28a240f589102b7770acd80111b2426947880487988fe5383f97bf97eef915",
+    "rateHz": 16000,
+    "durationSeconds": 6.33
+  },
+  "cert-cles-b1-2": {
+    "file": "cert-cles-b1-2.wav",
+    "script": "The library volunteer says the small room has step-free access and is available at two. It can hold twelve people, so you need to count the group before confirming.",
+    "sha256": "7c5497e36b9ac118a15cd612b74295c4bf9519cb643241d0a26d272c4f35e1da",
+    "rateHz": 16000,
+    "durationSeconds": 9.39
+  },
+  "cert-cles-b2-1": {
+    "file": "cert-cles-b2-1.wav",
+    "script": "The park organiser says the covered space is only available after four, and rain is likely in the afternoon.",
+    "sha256": "7d0297382cb72369b3fd9d4e2f389d0d51b4c0e79e106bc72c8a6f12e35426a0",
+    "rateHz": 16000,
+    "durationSeconds": 6.33
+  },
+  "cert-cles-b2-2": {
+    "file": "cert-cles-b2-2.wav",
+    "script": "The library volunteer says the small room has step-free access and is available at two. It can hold twelve people, so you need to count the group before confirming.",
+    "sha256": "ce45cff92863ad291b6d1d2bc0d8e1d2b050bf3d624bd7ca714eaf671656ffdf",
+    "rateHz": 16000,
+    "durationSeconds": 9.39
+  },
+  "cert-cles-c1-1": {
+    "file": "cert-cles-c1-1.wav",
+    "script": "The park organiser says the covered space is only available after four, and rain is likely in the afternoon.",
+    "sha256": "9fea789dddd13b641a1933269ae7c52ee817a4a796fcea53e9e0c5c6f16685c3",
+    "rateHz": 16000,
+    "durationSeconds": 6.33
+  },
+  "cert-cles-c1-2": {
+    "file": "cert-cles-c1-2.wav",
+    "script": "The library volunteer says the small room has step-free access and is available at two. It can hold twelve people, so you need to count the group before confirming.",
+    "sha256": "534d5f32cdcad24c6bb08d45df9d2cb99aa068bf4023068479906fdd183abe09",
+    "rateHz": 16000,
+    "durationSeconds": 9.39
+  },
+  "cert-study-1-part-1": {
+    "file": "cert-study-1-part-1.wav",
+    "script": "People often say that planting more trees will automatically cool every part of a city. The study we are discussing asks a narrower question. Researchers compared two streets at midday. One had several mature trees with broad branches, and the other had young trees spaced far apart.",
+    "sha256": "1d95aedb774002eb7d1ab1a2f9be0dc0ea97b7fc01bee0c565a1c443cb82ae0b",
+    "rateHz": 16000,
+    "durationSeconds": 15.705
+  },
+  "cert-study-1-part-2": {
+    "file": "cert-study-1-part-2.wav",
+    "script": "The largest difference was measured under the mature trees, not along the whole street. That matters for someone waiting for a bus, but it does not tell us how much cooler the city will be overnight. To answer that, we would need measurements at more sites and at different times of day.",
+    "sha256": "0d582569abde77f917a838aae5e84970c26c78b52656047394651fc55905872a",
+    "rateHz": 16000,
+    "durationSeconds": 15.185
+  },
+  "cert-first-1-part-1": {
+    "file": "cert-first-1-part-1.wav",
+    "script": "I liked the idea of opening the hall every evening, but the first month made me rethink it. Tuesday was normally quiet, whereas people queued on Thursdays. At first I assumed the opening hours were to blame. Then volunteers told me that Thursdays were the only day with a regular programme.",
+    "sha256": "c0176d90cd0174e9e8778ca595b5a1ad2e13d6a892be5874464c5493e0c1560f",
+    "rateHz": 16000,
+    "durationSeconds": 16.46
+  },
+  "cert-first-1-part-2": {
+    "file": "cert-first-1-part-2.wav",
+    "script": "I would keep the door open when a group has something planned, rather than expecting the building alone to attract people. That still leaves a problem for groups that cannot organise a large event. We could reserve one short slot a week for them and see whether people come.",
+    "sha256": "841eb95b260d96ee6998d28aef434ca585bc66331e613168ef7e28686ebf5474",
+    "rateHz": 16000,
+    "durationSeconds": 14.265
+  },
+  "cert-advanced-1-part-1": {
+    "file": "cert-advanced-1-part-1.wav",
+    "script": "When the library proposed a later opening time, most of the survey responses were positive. That sounds straightforward until you ask who responded. The form was handed out at the desk in the evening, so almost everyone who filled it in already used the library after work.",
+    "sha256": "7713ac90b91732cdf4e6fec12416418c4ad3707a6b37c264450decbea6c5f0a4",
+    "rateHz": 16000,
+    "durationSeconds": 15.31
+  },
+  "cert-advanced-1-part-2": {
+    "file": "cert-advanced-1-part-2.wav",
+    "script": "They had good reasons for wanting more time, and I would not discount those reasons. But the decision also affects people who cannot get there before closing at all, and the survey tells us very little about them. My suggestion is to try a small change for a month while collecting views outside the building.",
+    "sha256": "f9fe1ffd34412062b868c1679f5a2751500591cb4eee9866ed65152c892378bd",
+    "rateHz": 16000,
+    "durationSeconds": 17.225
+  },
+  "cert-advanced-1-part-3": {
+    "file": "cert-advanced-1-part-3.wav",
+    "script": "A trial will not settle every question, but at least it lets us compare what people say with what actually happens.",
+    "sha256": "c65c11b6f934db3ec2f51412113d133c334e21553bc333612173be208ae192cd",
+    "rateHz": 16000,
+    "durationSeconds": 6.925
+  }
+}

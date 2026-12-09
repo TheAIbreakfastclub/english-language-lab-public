@@ -1,0 +1,82 @@
+{
+  "listen-01": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Notice what Maya asks."
+  },
+  "listen-02": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Listen after “bring”."
+  },
+  "listen-03": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Listen for the adjective and noun."
+  },
+  "listen-04": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Listen to the request as a whole."
+  },
+  "listen-05": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Both gaps link a verb or destination."
+  },
+  "listen-06": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Keep the three details in separate slots."
+  },
+  "listen-07": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Listen for “only if”."
+  },
+  "listen-08": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Use the contrast introduced by “but”."
+  },
+  "listen-09": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Listen to the first half, before “or”."
+  },
+  "listen-10": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Separate the initial explanation from the decision."
+  },
+  "listen-11": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Listen for the condition and the precaution."
+  },
+  "listen-12": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Separate changes from what stays fixed."
+  },
+  "listen-13": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Listen for the limits placed on the evidence."
+  },
+  "listen-14": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Identify the limitation and the proposed remedy."
+  },
+  "listen-15": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Keep immediate action separate from the conditional proposal."
+  },
+  "listen-16": {
+    "practice": 4,
+    "assessment": 2,
+    "cue": "Listen to the two qualifications."
+  }
+}

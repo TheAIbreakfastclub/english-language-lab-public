@@ -1,0 +1,100 @@
+{
+  "listen-03": {
+    "file": "listen-03.wav",
+    "script": "Please leave your keys on the small table by the door.",
+    "sha256": "aee3e875b91d8613b2c677fd88d99f2e8e39b0692d07713ba3cb3cc2973e6629",
+    "rateHz": 16000,
+    "durationSeconds": 3.185
+  },
+  "listen-04": {
+    "file": "listen-04.wav",
+    "script": "Could I have an ice cream, please?",
+    "sha256": "d34f3c122ec68d8f42a833fa5d363063a89972eebb050d005d300753afc81369",
+    "rateHz": 16000,
+    "durationSeconds": 2.375
+  },
+  "listen-05": {
+    "file": "listen-05.wav",
+    "script": "I need to get to the station before eight.",
+    "sha256": "e16cb4319072fe6f9ade3e34a9fce713006326450b711fcc4235752b3e8415d1",
+    "rateHz": 16000,
+    "durationSeconds": 2.385
+  },
+  "listen-06": {
+    "file": "listen-06.wav",
+    "script": "On Friday we meet at the north entrance at nine fifteen. Bring water. Lucy will bring the maps.",
+    "sha256": "e750132db8c62a377ea3bc9d6e0548932f9bd8926a086e9dbfdef8ef474d18c4",
+    "rateHz": 16000,
+    "durationSeconds": 5.785
+  },
+  "listen-07": {
+    "file": "listen-07.wav",
+    "script": "The morning workshop is full. There are places at two, but only if you register before noon.",
+    "sha256": "c93108de2a8fbcbf06c4924aa924025cdb4e9dde923f9056d9ea15b6485636af",
+    "rateHz": 16000,
+    "durationSeconds": 5.775
+  },
+  "listen-08": {
+    "file": "listen-08.wav",
+    "script": "I brought my umbrella, but look at the sky now. Let us sit outside while we can.",
+    "sha256": "8e6b96190a936c168a4acc976bd84b0b76862e950d49bd591d3532f77bc5c5e4",
+    "rateHz": 16000,
+    "durationSeconds": 5.33
+  },
+  "listen-09": {
+    "file": "listen-09.wav",
+    "script": "Did you ask her to leave it on the desk, or did you ask her to bring it back?",
+    "sha256": "8f2730e03673b379b5424577f6ba72cc9d8c3e92147d57b78d661e38782a48a1",
+    "rateHz": 16000,
+    "durationSeconds": 4.17
+  },
+  "listen-10": {
+    "file": "listen-10.wav",
+    "script": "At first we thought the late buses were the problem. But when we watched the queue, most passengers arrived on time and waited to pay. We decided to test a faster way to buy tickets.",
+    "sha256": "2c318f830bcf8207e435564dad6bfe59232ce5437f36bfdbc18f2b750d25be05",
+    "rateHz": 16000,
+    "durationSeconds": 10.3
+  },
+  "listen-11": {
+    "file": "listen-11.wav",
+    "script": "We can use the courtyard if the forecast holds. I have kept the indoor room on the booking, just in case.",
+    "sha256": "d68fa7997205265272e46a3193365ddc9ac21d88429c4c378f479e69cc9e4d52",
+    "rateHz": 16000,
+    "durationSeconds": 6.29
+  },
+  "listen-12": {
+    "file": "listen-12.wav",
+    "script": "The meeting has moved from Tuesday to Thursday. The start stays at six. Most of the agenda is unchanged, but we will discuss the budget first so Kim can leave early.",
+    "sha256": "0b9275553b04b1484851864fd070f9780a346d829e2f0652ae71eef2e3f09599",
+    "rateHz": 16000,
+    "durationSeconds": 9.645
+  },
+  "listen-13": {
+    "file": "listen-13.wav",
+    "script": "The trial did shorten journeys, but only for people who already lived near a stop. That is a benefit worth keeping. It is not, on its own, evidence that the route serves the whole town better.",
+    "sha256": "c5c512306ec5dbf0ec0628764c843c415668d2d6625c03599bd5bd99b2f09e9d",
+    "rateHz": 16000,
+    "durationSeconds": 10.67
+  },
+  "listen-14": {
+    "file": "listen-14.wav",
+    "script": "The survey suggests people want a later closing time. The awkward part is that we sent it mostly to people who already visit in the evening. Before changing the hours, I would ask people who currently cannot come at all.",
+    "sha256": "9d5d6fe616b17e0a7bb0283edd9194b2fcdcf9f6f5c47a5f666a2bf6b3ed82e5",
+    "rateHz": 16000,
+    "durationSeconds": 12.135
+  },
+  "listen-15": {
+    "file": "listen-15.wav",
+    "script": "The path is open again, though it is narrower by the river. We could put up a sign now, which would help people plan. Widening it is a separate decision and should wait until we know how often people use it.",
+    "sha256": "0e0b176e7b3a4dbb1b7baeabfcdf59cff7de4a97c2c7b7033e3c3172d32fd357",
+    "rateHz": 16000,
+    "durationSeconds": 10.83
+  },
+  "listen-16": {
+    "file": "listen-16.wav",
+    "script": "I would not call the first attempt a failure. We learned which instructions caused confusion. Still, I would not repeat it unchanged just because most people eventually got through.",
+    "sha256": "6e5e5eb771f5cffe6b7b75434cab25a3d809b6e821154e658e8c276df3128622",
+    "rateHz": 16000,
+    "durationSeconds": 10.6
+  }
+}

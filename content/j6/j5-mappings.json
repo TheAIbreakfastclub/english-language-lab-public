@@ -1,0 +1,194 @@
+{
+  "listen-01": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "toeic-lr": "talk"
+    },
+    "review": "pending-expert",
+    "band": "A2",
+    "taskComplexity": "Why is Maya calling?",
+    "linguisticComplexity": "Short familiar clauses and concrete detail.",
+    "documentWords": 24,
+    "cognitiveDemand": "Identify purpose or main idea"
+  },
+  "listen-02": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "cambridge-a2-key": "listening-mcq"
+    },
+    "review": "pending-expert",
+    "band": "A2",
+    "taskComplexity": "What should you bring back?",
+    "linguisticComplexity": "Short familiar clauses and concrete detail.",
+    "documentWords": 21,
+    "cognitiveDemand": "Locate explicitly stated information"
+  },
+  "listen-03": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "cles-en-b1": "integrated-sources"
+    },
+    "review": "pending-expert",
+    "band": "A2",
+    "taskComplexity": "Complete: Please leave your keys on the ___ by the door.",
+    "linguisticComplexity": "Short familiar clauses and concrete detail.",
+    "documentWords": 11,
+    "cognitiveDemand": "Recover a constrained missing phrase"
+  },
+  "listen-04": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "cambridge-a2-key": "listening-mcq"
+    },
+    "review": "pending-expert",
+    "band": "A2",
+    "taskComplexity": "Select the words you heard between “have” and “please”.",
+    "linguisticComplexity": "Short familiar clauses and concrete detail.",
+    "documentWords": 7,
+    "cognitiveDemand": "Disambiguate boundaries using context"
+  },
+  "listen-05": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "cles-en-b1": "integrated-sources"
+    },
+    "review": "pending-expert",
+    "band": "B1",
+    "taskComplexity": "Complete: I need ___ get ___ the station.",
+    "linguisticComplexity": "Familiar clauses with sequencing or an explicit condition.",
+    "documentWords": 9,
+    "cognitiveDemand": "Recover function words in phrase context"
+  },
+  "listen-06": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "toeic-lr": "talk"
+    },
+    "review": "pending-expert",
+    "band": "B1",
+    "taskComplexity": "Make brief notes: entrance, time, and what you should bring.",
+    "linguisticComplexity": "Familiar clauses with sequencing or an explicit condition.",
+    "documentWords": 18,
+    "cognitiveDemand": "Select and organize stated details"
+  },
+  "listen-07": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "toeic-lr": "talk"
+    },
+    "review": "pending-expert",
+    "band": "B1",
+    "taskComplexity": "What must someone do to get an afternoon place?",
+    "linguisticComplexity": "Familiar clauses with sequencing or an explicit condition.",
+    "documentWords": 17,
+    "cognitiveDemand": "Locate explicitly stated information"
+  },
+  "listen-08": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "cambridge-b1-preliminary": "listening-mcq"
+    },
+    "review": "pending-expert",
+    "band": "B1",
+    "taskComplexity": "What does the speaker most likely want to do now?",
+    "linguisticComplexity": "Familiar clauses with sequencing or an explicit condition.",
+    "documentWords": 17,
+    "cognitiveDemand": "Integrate cues and infer the speaker’s position"
+  },
+  "listen-09": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "cles-en-b2": "integrated-sources"
+    },
+    "review": "pending-expert",
+    "band": "B2",
+    "taskComplexity": "Write the first action proposed.",
+    "linguisticComplexity": "Contrasts across clauses and decisions supported by context.",
+    "documentWords": 19,
+    "cognitiveDemand": "Recover a phrase and distinguish boundaries"
+  },
+  "listen-10": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "toefl-ibt-2026-01": "academic-talk"
+    },
+    "review": "pending-expert",
+    "band": "B2",
+    "taskComplexity": "Which summary best reflects the decision?",
+    "linguisticComplexity": "Contrasts across clauses and decisions supported by context.",
+    "documentWords": 35,
+    "cognitiveDemand": "Identify purpose or main idea"
+  },
+  "listen-11": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "cambridge-b2-first": "viewpoint"
+    },
+    "review": "pending-expert",
+    "band": "B2",
+    "taskComplexity": "Why is the indoor room still booked?",
+    "linguisticComplexity": "Contrasts across clauses and decisions supported by context.",
+    "documentWords": 21,
+    "cognitiveDemand": "Integrate cues and infer the speaker’s position"
+  },
+  "listen-12": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "toeic-lr": "talk"
+    },
+    "review": "pending-expert",
+    "band": "B2",
+    "taskComplexity": "Note the new day, what stays fixed, and the first agenda item.",
+    "linguisticComplexity": "Contrasts across clauses and decisions supported by context.",
+    "documentWords": 31,
+    "cognitiveDemand": "Select and organize stated details"
+  },
+  "listen-13": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "toefl-ibt-2026-01": "academic-talk"
+    },
+    "review": "pending-expert",
+    "band": "C1",
+    "taskComplexity": "Which claim would the speaker reject?",
+    "linguisticComplexity": "Qualified claims, pragmatic stance and evidence limits.",
+    "documentWords": 36,
+    "cognitiveDemand": "Integrate cues and infer the speaker’s position"
+  },
+  "listen-14": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "cles-en-c1": "integrated-sources"
+    },
+    "review": "pending-expert",
+    "band": "C1",
+    "taskComplexity": "What is the main recommendation?",
+    "linguisticComplexity": "Qualified claims, pragmatic stance and evidence limits.",
+    "documentWords": 40,
+    "cognitiveDemand": "Identify purpose or main idea"
+  },
+  "listen-15": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "cambridge-c1-advanced": "sentence-completion"
+    },
+    "review": "pending-expert",
+    "band": "C1",
+    "taskComplexity": "Note the immediate action, the deferred action and the evidence needed.",
+    "linguisticComplexity": "Qualified claims, pragmatic stance and evidence limits.",
+    "documentWords": 41,
+    "cognitiveDemand": "Select and organize stated details"
+  },
+  "listen-16": {
+    "practice": "construct-training",
+    "profileTaskFormats": {
+      "toefl-ibt-2026-01": "academic-talk"
+    },
+    "review": "pending-expert",
+    "band": "C1",
+    "taskComplexity": "What is the speaker’s position?",
+    "linguisticComplexity": "Qualified claims, pragmatic stance and evidence limits.",
+    "documentWords": 29,
+    "cognitiveDemand": "Integrate cues and infer the speaker’s position"
+  }
+}

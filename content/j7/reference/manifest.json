@@ -1,0 +1,226 @@
+{
+  "diag-a2-practice-1": {
+    "file": "diag-a2-practice-1.wav",
+    "script": "Meet me by the library at four.",
+    "sha256": "4fb1fb44ea5ee92486a54772585f5c4ea378f6dd22251a000f8ce71cb74dd777",
+    "rateHz": 16000,
+    "durationSeconds": 2.085
+  },
+  "diag-a2-practice-2": {
+    "file": "diag-a2-practice-2.wav",
+    "script": "Hi, I found your bag. I will bring it back tomorrow.",
+    "sha256": "160b2803369a31b1abcc058dc3f90a459902d97ca7c873769009d699137ebf85",
+    "rateHz": 16000,
+    "durationSeconds": 3.875
+  },
+  "diag-a2-practice-3": {
+    "file": "diag-a2-practice-3.wav",
+    "script": "The word on the card is thin.",
+    "sha256": "0ff6116ad4a21717ab5e5ca5cd5470b2e248d88e7814472ec691febf023e38e6",
+    "rateHz": 16000,
+    "durationSeconds": 1.92
+  },
+  "diag-a2-practice-4": {
+    "file": "diag-a2-practice-4.wav",
+    "script": "Please repeat the word van.",
+    "sha256": "b3793164f4b3c559f9ae6bd698a14ae2b04bf21f54feb446b264e441ab42655a",
+    "rateHz": 16000,
+    "durationSeconds": 2.04
+  },
+  "diag-a2-practice-5": {
+    "file": "diag-a2-practice-5.wav",
+    "script": "Could I have an orange, please?",
+    "sha256": "600b1f0e69151b4c24e09774a1d476a0eb97316e6f4168301600b0b7031ab0fe",
+    "rateHz": 16000,
+    "durationSeconds": 1.975
+  },
+  "diag-a2-practice-6": {
+    "file": "diag-a2-practice-6.wav",
+    "script": "I left my coat at home. May I sit inside?",
+    "sha256": "068c08350ad1de762d48ba4f68093059f7926bf990bbca6cc1aba4c96cda9836",
+    "rateHz": 16000,
+    "durationSeconds": 3.14
+  },
+  "diag-a2-transfer-1": {
+    "file": "diag-a2-transfer-1.wav",
+    "script": "The lost hat is in a box by the office door.",
+    "sha256": "dd752febbb69bdfb43c96051218226e9bfa3bb82cfa1aa91187d74519f5ea3ca",
+    "rateHz": 16000,
+    "durationSeconds": 2.57
+  },
+  "diag-a2-transfer-2": {
+    "file": "diag-a2-transfer-2.wav",
+    "script": "Listen to the target word: tin.",
+    "sha256": "f4f54cbdf6ac2de6b6c72a4b2e8a1e1456efc2c6e2487a9be8d86403d97c6b6c",
+    "rateHz": 16000,
+    "durationSeconds": 2.06
+  },
+  "diag-b1-practice-1": {
+    "file": "diag-b1-practice-1.wav",
+    "script": "The morning group meets at nine. If your name is on the afternoon list, come at two instead.",
+    "sha256": "26ed3f41ff50702308e717dc9952932449ba7db34b4a86aeae1ca27172217b01",
+    "rateHz": 16000,
+    "durationSeconds": 5.165
+  },
+  "diag-b1-practice-2": {
+    "file": "diag-b1-practice-2.wav",
+    "script": "I am leaving a message because our usual room is being painted. We can still meet, but we need to use the hall this week.",
+    "sha256": "5c5e01e15bd372848047fd30f1968d0bb9e568b68c0a1fb1c8d12991df69411f",
+    "rateHz": 16000,
+    "durationSeconds": 7.175
+  },
+  "diag-b1-practice-3": {
+    "file": "diag-b1-practice-3.wav",
+    "script": "In the phrase the early ship, listen to the last word.",
+    "sha256": "64d755df8a96c114e35a5296492151c3f23f7e6e0f773e699e46428fed09886d",
+    "rateHz": 16000,
+    "durationSeconds": 3.365
+  },
+  "diag-b1-practice-4": {
+    "file": "diag-b1-practice-4.wav",
+    "script": "Please write the word fine on the label.",
+    "sha256": "15f6c414ca3dda1a4c4b686284e1017eed8c45c1ba7fbd791b1c50e21462668b",
+    "rateHz": 16000,
+    "durationSeconds": 2.655
+  },
+  "diag-b1-practice-5": {
+    "file": "diag-b1-practice-5.wav",
+    "script": "Did you ask her to bring it back, or did you leave it there?",
+    "sha256": "95e40f6572de30431d8a9ccb9bfee080bae6621e32bee14fc55b290afbbaf030",
+    "rateHz": 16000,
+    "durationSeconds": 3.44
+  },
+  "diag-b1-practice-6": {
+    "file": "diag-b1-practice-6.wav",
+    "script": "We had planned a walk, but look at the clouds. I have kept the room booked, just in case.",
+    "sha256": "328afb90b764f08e6c083049eef977b675fd9b5c6833cede99959abd36907034",
+    "rateHz": 16000,
+    "durationSeconds": 5.16
+  },
+  "diag-b1-transfer-1": {
+    "file": "diag-b1-transfer-1.wav",
+    "script": "Pickup is at half past six. The gate will close ten minutes later.",
+    "sha256": "d6e0a13ed8f4a460b40246f12bf30445952205d30398844c50a77d2cf72c1fa1",
+    "rateHz": 16000,
+    "durationSeconds": 3.955
+  },
+  "diag-b1-transfer-2": {
+    "file": "diag-b1-transfer-2.wav",
+    "script": "The sign says sheep, and that is the word to repeat.",
+    "sha256": "3ad2d5541df6ec0c85d46df1a39a1453d60208755244b26ea8abd563d3d46e95",
+    "rateHz": 16000,
+    "durationSeconds": 2.935
+  },
+  "diag-b2-practice-1": {
+    "file": "diag-b2-practice-1.wav",
+    "script": "We will keep the first speaker at ten. The discussion moves to eleven because two visitors can only join afterwards. Lunch still starts at noon.",
+    "sha256": "2cdf7f406f37a64f6f5d221bba7b73f89551edddd38b119cd7b95cc8638794b1",
+    "rateHz": 16000,
+    "durationSeconds": 8.7
+  },
+  "diag-b2-practice-2": {
+    "file": "diag-b2-practice-2.wav",
+    "script": "At first I thought the queue meant we needed another desk. Then I noticed visitors were being sent back to fill in the same form twice. I would simplify the form before hiring anyone.",
+    "sha256": "dabbfd919386bf0289604f1d985b44567e7203c3f300b8e9898e6207578046ca",
+    "rateHz": 16000,
+    "durationSeconds": 9.985
+  },
+  "diag-b2-practice-3": {
+    "file": "diag-b2-practice-3.wav",
+    "script": "The final word in a ticket for the ferry is ferry.",
+    "sha256": "2b05f6446557073f9f0b0176b8e2b86dc53c0b0e6e8195865f605ca2a663e744",
+    "rateHz": 16000,
+    "durationSeconds": 2.855
+  },
+  "diag-b2-practice-4": {
+    "file": "diag-b2-practice-4.wav",
+    "script": "She says that the last word in her example is tree.",
+    "sha256": "7c823c04b2393d8f3a7f35926c0bf59e6249589118f27d1ab14e7789debd7aee",
+    "rateHz": 16000,
+    "durationSeconds": 3.12
+  },
+  "diag-b2-practice-5": {
+    "file": "diag-b2-practice-5.wav",
+    "script": "I could have left the parcel at the desk, but I took it upstairs so it would not be in the way.",
+    "sha256": "3e6973bedde75ea7bdb1088446563c1572fd3945465605a89c7f9a82a3665b45",
+    "rateHz": 16000,
+    "durationSeconds": 5.09
+  },
+  "diag-b2-practice-6": {
+    "file": "diag-b2-practice-6.wav",
+    "script": "The bigger room looks good on paper. Last time we spent most of the session getting people to move their chairs so they could hear. I would choose the smaller one if it is free.",
+    "sha256": "e11c57c4772183d57d03711091a9babef6a66dd4fa86078387dea2683ba0209b",
+    "rateHz": 16000,
+    "durationSeconds": 9.73
+  },
+  "diag-b2-transfer-1": {
+    "file": "diag-b2-transfer-1.wav",
+    "script": "We will replace the old signs this week. The website will stay as it is until the new photos are ready.",
+    "sha256": "632eba86fb4aacb674458e185b388e18819d874c2c1636b96d3cd44d13fe231e",
+    "rateHz": 16000,
+    "durationSeconds": 5.71
+  },
+  "diag-b2-transfer-2": {
+    "file": "diag-b2-transfer-2.wav",
+    "script": "To confirm the caption, she repeated its final word: three.",
+    "sha256": "60c0508e44d4f6763a9574c342c9c6c281f443534f3b461ff222eb42a46a69cc",
+    "rateHz": 16000,
+    "durationSeconds": 3.84
+  },
+  "diag-c1-practice-1": {
+    "file": "diag-c1-practice-1.wav",
+    "script": "We are extending Tuesday opening hours for a month. The extension covers the reading room but not the desk services. Staffing those services would need a separate decision.",
+    "sha256": "06691593edae303736c0f578ee20e54e5353c9d404ae094d4d2c2fde7d045859",
+    "rateHz": 16000,
+    "durationSeconds": 9.295
+  },
+  "diag-c1-practice-2": {
+    "file": "diag-c1-practice-2.wav",
+    "script": "The survey suggests people want more weekend activities. We asked people who already attend on Saturdays, so the result is worth noting but it cannot tell us why other residents stay away. A short trial should include invitations outside the current group.",
+    "sha256": "c670601651d422fa7a242b9363a4de9dbe7e3f1769f849b407075fe199ef4a3b",
+    "rateHz": 16000,
+    "durationSeconds": 14.85
+  },
+  "diag-c1-practice-3": {
+    "file": "diag-c1-practice-3.wav",
+    "script": "The committee used the phrase a narrow path and then repeated the final word: path.",
+    "sha256": "d24cc2b3da48ab9f7afcd2cd609b35e8c90298ee29cd8bef61e21508e5b0ad05",
+    "rateHz": 16000,
+    "durationSeconds": 4.1
+  },
+  "diag-c1-practice-4": {
+    "file": "diag-c1-practice-4.wav",
+    "script": "The word after the second pause is leave.",
+    "sha256": "b58e372e61d699c958337c291bf520d6369268b265215dfcf29e8aea0722974f",
+    "rateHz": 16000,
+    "durationSeconds": 2.355
+  },
+  "diag-c1-practice-5": {
+    "file": "diag-c1-practice-5.wav",
+    "script": "You might have thought we were about to abandon the plan, but what we actually did was narrow the trial to one site.",
+    "sha256": "480e482f77aa7a50f36e4f7d823901ef2adc7e92cd3205f5f6773fa9dff2f5ab",
+    "rateHz": 16000,
+    "durationSeconds": 5.98
+  },
+  "diag-c1-practice-6": {
+    "file": "diag-c1-practice-6.wav",
+    "script": "I would call the trial informative rather than successful. It told us who could use the service and where the instructions failed. If we repeat it without changes, we would be ignoring the most valuable thing it revealed.",
+    "sha256": "f88e6f03ab9d942af98c469251d82fbf83bf26237b5f21271b5012237b1f8669",
+    "rateHz": 16000,
+    "durationSeconds": 12.425
+  },
+  "diag-c1-transfer-1": {
+    "file": "diag-c1-transfer-1.wav",
+    "script": "Only the upstairs study area stays open during the works. The printers downstairs will be switched off.",
+    "sha256": "a56b9999a6b5b716d230c183605642d2f8a390153e8b8e45e30b951edbba8ea0",
+    "rateHz": 16000,
+    "durationSeconds": 6.25
+  },
+  "diag-c1-transfer-2": {
+    "file": "diag-c1-transfer-2.wav",
+    "script": "The editor read the new caption and confirmed the final word: leaf.",
+    "sha256": "4e5f22948badbe4fc9c9825c343ad311a476ccf489c128cc8fe9cd54e1a0608d",
+    "rateHz": 16000,
+    "durationSeconds": 4.035
+  }
+}

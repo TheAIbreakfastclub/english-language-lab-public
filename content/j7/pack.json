@@ -1,0 +1,1513 @@
+{
+  "schemaVersion": 3,
+  "revision": "diagnostic-j7",
+  "title": "J7 diagnostic bank",
+  "references": [
+    {
+      "id": "diag-a2-practice-1",
+      "script": "Meet me by the library at four.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-a2-practice-1.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-a2-practice-2",
+      "script": "Hi, I found your bag. I will bring it back tomorrow.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-a2-practice-2.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-a2-practice-3",
+      "script": "The word on the card is thin.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-a2-practice-3.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-a2-practice-4",
+      "script": "Please repeat the word van.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-a2-practice-4.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-a2-practice-5",
+      "script": "Could I have an orange, please?",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-a2-practice-5.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-a2-practice-6",
+      "script": "I left my coat at home. May I sit inside?",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-a2-practice-6.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-a2-transfer-1",
+      "script": "The lost hat is in a box by the office door.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-a2-transfer-1.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-a2-transfer-2",
+      "script": "Listen to the target word: tin.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-a2-transfer-2.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b1-practice-1",
+      "script": "The morning group meets at nine. If your name is on the afternoon list, come at two instead.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b1-practice-1.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b1-practice-2",
+      "script": "I am leaving a message because our usual room is being painted. We can still meet, but we need to use the hall this week.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b1-practice-2.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b1-practice-3",
+      "script": "In the phrase the early ship, listen to the last word.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b1-practice-3.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b1-practice-4",
+      "script": "Please write the word fine on the label.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b1-practice-4.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b1-practice-5",
+      "script": "Did you ask her to bring it back, or did you leave it there?",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b1-practice-5.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b1-practice-6",
+      "script": "We had planned a walk, but look at the clouds. I have kept the room booked, just in case.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b1-practice-6.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b1-transfer-1",
+      "script": "Pickup is at half past six. The gate will close ten minutes later.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b1-transfer-1.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b1-transfer-2",
+      "script": "The sign says sheep, and that is the word to repeat.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b1-transfer-2.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b2-practice-1",
+      "script": "We will keep the first speaker at ten. The discussion moves to eleven because two visitors can only join afterwards. Lunch still starts at noon.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b2-practice-1.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b2-practice-2",
+      "script": "At first I thought the queue meant we needed another desk. Then I noticed visitors were being sent back to fill in the same form twice. I would simplify the form before hiring anyone.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b2-practice-2.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b2-practice-3",
+      "script": "The final word in a ticket for the ferry is ferry.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b2-practice-3.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b2-practice-4",
+      "script": "She says that the last word in her example is tree.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b2-practice-4.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b2-practice-5",
+      "script": "I could have left the parcel at the desk, but I took it upstairs so it would not be in the way.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b2-practice-5.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b2-practice-6",
+      "script": "The bigger room looks good on paper. Last time we spent most of the session getting people to move their chairs so they could hear. I would choose the smaller one if it is free.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b2-practice-6.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b2-transfer-1",
+      "script": "We will replace the old signs this week. The website will stay as it is until the new photos are ready.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b2-transfer-1.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-b2-transfer-2",
+      "script": "To confirm the caption, she repeated its final word: three.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-b2-transfer-2.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-c1-practice-1",
+      "script": "We are extending Tuesday opening hours for a month. The extension covers the reading room but not the desk services. Staffing those services would need a separate decision.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-c1-practice-1.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-c1-practice-2",
+      "script": "The survey suggests people want more weekend activities. We asked people who already attend on Saturdays, so the result is worth noting but it cannot tell us why other residents stay away. A short trial should include invitations outside the current group.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-c1-practice-2.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-c1-practice-3",
+      "script": "The committee used the phrase a narrow path and then repeated the final word: path.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-c1-practice-3.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-c1-practice-4",
+      "script": "The word after the second pause is leave.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-c1-practice-4.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-c1-practice-5",
+      "script": "You might have thought we were about to abandon the plan, but what we actually did was narrow the trial to one site.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-c1-practice-5.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-c1-practice-6",
+      "script": "I would call the trial informative rather than successful. It told us who could use the service and where the instructions failed. If we repeat it without changes, we would be ignoring the most valuable thing it revealed.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-c1-practice-6.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-c1-transfer-1",
+      "script": "Only the upstairs study area stays open during the works. The printers downstairs will be switched off.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-c1-transfer-1.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    },
+    {
+      "id": "diag-c1-transfer-2",
+      "script": "The editor read the new caption and confirmed the final word: leaf.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "diag-c1-transfer-2.wav",
+      "provenance": "Original J7 wording, Debian Flite CMU US SLT; pending human review."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "diag-a2-practice-1",
+      "title": "A2 detail 1",
+      "skill": "detail",
+      "band": "A2",
+      "prerequisites": [],
+      "taskComplexity": "Where should you meet?",
+      "linguisticComplexity": "Original general-English discourse, 7 words",
+      "prompt": "Where should you meet?",
+      "rationale": "The location follows “by”.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-a2-practice-1"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "At the bus stop"
+          },
+          {
+            "id": "c",
+            "label": "Inside a shop"
+          },
+          {
+            "id": "a",
+            "label": "By the library"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-a2-practice-2",
+      "title": "A2 gist 2",
+      "skill": "gist",
+      "band": "A2",
+      "prerequisites": [],
+      "taskComplexity": "Why is the speaker calling?",
+      "linguisticComplexity": "Original general-English discourse, 11 words",
+      "prompt": "Why is the speaker calling?",
+      "rationale": "The speaker has already found it and plans to bring it back.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-a2-practice-2"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "To buy a bag"
+          },
+          {
+            "id": "a",
+            "label": "To return a bag"
+          },
+          {
+            "id": "b",
+            "label": "To borrow a bag"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-a2-practice-3",
+      "title": "A2 contrast 3",
+      "skill": "contrast",
+      "band": "A2",
+      "prerequisites": [],
+      "taskComplexity": "Which word did you hear?",
+      "linguisticComplexity": "Short target token in carrier; difficulty band is a curriculum slot",
+      "prompt": "Which word did you hear?",
+      "rationale": "Listen to the onset: the reference text begins the target with a dental fricative.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-a2-practice-3"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "a",
+            "label": "thin"
+          },
+          {
+            "id": "b",
+            "label": "tin"
+          },
+          {
+            "id": "c",
+            "label": "fin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-a2-practice-4",
+      "title": "A2 contrast 4",
+      "skill": "contrast",
+      "band": "A2",
+      "prerequisites": [],
+      "taskComplexity": "Which word did you hear?",
+      "linguisticComplexity": "Short target token in carrier; difficulty band is a curriculum slot",
+      "prompt": "Which word did you hear?",
+      "rationale": "The target onset is voiced in the intended reference.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-a2-practice-4"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "fan"
+          },
+          {
+            "id": "c",
+            "label": "man"
+          },
+          {
+            "id": "a",
+            "label": "van"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-a2-practice-5",
+      "title": "A2 connected speech 5",
+      "skill": "connected-speech",
+      "band": "A2",
+      "prerequisites": [],
+      "taskComplexity": "Choose the words after “have”.",
+      "linguisticComplexity": "Original general-English discourse, 6 words",
+      "prompt": "Choose the words after “have”.",
+      "rationale": "The vowel-initial noun is preceded by “an”.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-a2-practice-5"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "a lemon"
+          },
+          {
+            "id": "a",
+            "label": "an orange"
+          },
+          {
+            "id": "b",
+            "label": "an apple"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-a2-practice-6",
+      "title": "A2 inference 6",
+      "skill": "inference",
+      "band": "A2",
+      "prerequisites": [],
+      "taskComplexity": "What does the speaker probably want?",
+      "linguisticComplexity": "Original general-English discourse, 10 words",
+      "prompt": "What does the speaker probably want?",
+      "rationale": "The missing coat helps explain the request to go indoors.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-a2-practice-6"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "a",
+            "label": "Somewhere warmer"
+          },
+          {
+            "id": "b",
+            "label": "A new coat now"
+          },
+          {
+            "id": "c",
+            "label": "A seat outside"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-a2-transfer-1",
+      "title": "A2 detail 1",
+      "skill": "detail",
+      "band": "A2",
+      "prerequisites": [],
+      "taskComplexity": "Where is the hat?",
+      "linguisticComplexity": "Original general-English discourse, 11 words",
+      "prompt": "Where is the hat?",
+      "rationale": "The box is the stated location.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-a2-transfer-1"
+      ],
+      "acceptedVariants": [],
+      "tier": "transfer",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "On a chair in the hall"
+          },
+          {
+            "id": "c",
+            "label": "At the station desk"
+          },
+          {
+            "id": "a",
+            "label": "In a box by the office door"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-a2-transfer-2",
+      "title": "A2 contrast 2",
+      "skill": "contrast",
+      "band": "A2",
+      "prerequisites": [],
+      "taskComplexity": "Which word did you hear?",
+      "linguisticComplexity": "Short target token in carrier; difficulty band is a curriculum slot",
+      "prompt": "Which word did you hear?",
+      "rationale": "The target begins with a stop.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-a2-transfer-2"
+      ],
+      "acceptedVariants": [],
+      "tier": "transfer",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "fin"
+          },
+          {
+            "id": "a",
+            "label": "tin"
+          },
+          {
+            "id": "b",
+            "label": "thin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b1-practice-1",
+      "title": "B1 detail 1",
+      "skill": "detail",
+      "band": "B1",
+      "prerequisites": [],
+      "taskComplexity": "When should the afternoon group arrive?",
+      "linguisticComplexity": "Original general-English discourse, 18 words",
+      "prompt": "When should the afternoon group arrive?",
+      "rationale": "The second sentence changes the time for the afternoon group only.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b1-practice-1"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "At nine"
+          },
+          {
+            "id": "c",
+            "label": "At noon"
+          },
+          {
+            "id": "a",
+            "label": "At two"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b1-practice-2",
+      "title": "B1 gist 2",
+      "skill": "gist",
+      "band": "B1",
+      "prerequisites": [],
+      "taskComplexity": "What is the purpose of the message?",
+      "linguisticComplexity": "Original general-English discourse, 25 words",
+      "prompt": "What is the purpose of the message?",
+      "rationale": "The meeting continues in a different place.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b1-practice-2"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "To request help painting"
+          },
+          {
+            "id": "a",
+            "label": "To give a different venue"
+          },
+          {
+            "id": "b",
+            "label": "To cancel the meeting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b1-practice-3",
+      "title": "B1 contrast 3",
+      "skill": "contrast",
+      "band": "B1",
+      "prerequisites": [],
+      "taskComplexity": "Which word was last in the phrase?",
+      "linguisticComplexity": "Short target token in carrier; difficulty band is a curriculum slot",
+      "prompt": "Which word was last in the phrase?",
+      "rationale": "The intended vowel is the one in “ship”.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b1-practice-3"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "a",
+            "label": "ship"
+          },
+          {
+            "id": "b",
+            "label": "sheep"
+          },
+          {
+            "id": "c",
+            "label": "shop"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b1-practice-4",
+      "title": "B1 contrast 4",
+      "skill": "contrast",
+      "band": "B1",
+      "prerequisites": [],
+      "taskComplexity": "Which word is to be written?",
+      "linguisticComplexity": "Short target token in carrier; difficulty band is a curriculum slot",
+      "prompt": "Which word is to be written?",
+      "rationale": "The intended onset is /f/.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b1-practice-4"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "vine"
+          },
+          {
+            "id": "c",
+            "label": "mine"
+          },
+          {
+            "id": "a",
+            "label": "fine"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b1-practice-5",
+      "title": "B1 connected speech 5",
+      "skill": "connected-speech",
+      "band": "B1",
+      "prerequisites": [],
+      "taskComplexity": "What is the first action mentioned?",
+      "linguisticComplexity": "Original general-English discourse, 14 words",
+      "prompt": "What is the first action mentioned?",
+      "rationale": "The alternative begins after “or”.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b1-practice-5"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "Bring it there yourself"
+          },
+          {
+            "id": "a",
+            "label": "Ask her to bring it back"
+          },
+          {
+            "id": "b",
+            "label": "Ask her to leave it there"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b1-practice-6",
+      "title": "B1 inference 6",
+      "skill": "inference",
+      "band": "B1",
+      "prerequisites": [],
+      "taskComplexity": "Why is the room still booked?",
+      "linguisticComplexity": "Original general-English discourse, 19 words",
+      "prompt": "Why is the room still booked?",
+      "rationale": "“Just in case” introduces a precaution.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b1-practice-6"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "a",
+            "label": "It provides a backup"
+          },
+          {
+            "id": "b",
+            "label": "The walk is already cancelled"
+          },
+          {
+            "id": "c",
+            "label": "Someone needs to clean it"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b1-transfer-1",
+      "title": "B1 detail 1",
+      "skill": "detail",
+      "band": "B1",
+      "prerequisites": [],
+      "taskComplexity": "When is pickup?",
+      "linguisticComplexity": "Original general-English discourse, 13 words",
+      "prompt": "When is pickup?",
+      "rationale": "Pickup time precedes the closing time.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b1-transfer-1"
+      ],
+      "acceptedVariants": [],
+      "tier": "transfer",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "Twenty to seven"
+          },
+          {
+            "id": "c",
+            "label": "Six exactly"
+          },
+          {
+            "id": "a",
+            "label": "Half past six"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b1-transfer-2",
+      "title": "B1 contrast 2",
+      "skill": "contrast",
+      "band": "B1",
+      "prerequisites": [],
+      "taskComplexity": "Which word is on the sign?",
+      "linguisticComplexity": "Short target token in carrier; difficulty band is a curriculum slot",
+      "prompt": "Which word is on the sign?",
+      "rationale": "The intended vowel is the one in “sheep”.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b1-transfer-2"
+      ],
+      "acceptedVariants": [],
+      "tier": "transfer",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "shape"
+          },
+          {
+            "id": "a",
+            "label": "sheep"
+          },
+          {
+            "id": "b",
+            "label": "ship"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b2-practice-1",
+      "title": "B2 detail 1",
+      "skill": "detail",
+      "band": "B2",
+      "prerequisites": [],
+      "taskComplexity": "What part of the plan has changed?",
+      "linguisticComplexity": "Original general-English discourse, 25 words",
+      "prompt": "What part of the plan has changed?",
+      "rationale": "The only revised event is the discussion.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b2-practice-1"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "The first speaker’s time"
+          },
+          {
+            "id": "c",
+            "label": "The lunch time"
+          },
+          {
+            "id": "a",
+            "label": "The discussion time"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b2-practice-2",
+      "title": "B2 gist 2",
+      "skill": "gist",
+      "band": "B2",
+      "prerequisites": [],
+      "taskComplexity": "What is the main recommendation?",
+      "linguisticComplexity": "Original general-English discourse, 34 words",
+      "prompt": "What is the main recommendation?",
+      "rationale": "The diagnosis shifts from capacity to repeated paperwork.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b2-practice-2"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "Close the desk earlier"
+          },
+          {
+            "id": "a",
+            "label": "Fix the paperwork first"
+          },
+          {
+            "id": "b",
+            "label": "Recruit another worker immediately"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b2-practice-3",
+      "title": "B2 contrast 3",
+      "skill": "contrast",
+      "band": "B2",
+      "prerequisites": [],
+      "taskComplexity": "Which word ends the phrase?",
+      "linguisticComplexity": "Short target token in carrier; difficulty band is a curriculum slot",
+      "prompt": "Which word ends the phrase?",
+      "rationale": "The intended /f/ stands in contrast to /v/.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b2-practice-3"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "a",
+            "label": "ferry"
+          },
+          {
+            "id": "b",
+            "label": "very"
+          },
+          {
+            "id": "c",
+            "label": "fairly"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b2-practice-4",
+      "title": "B2 contrast 4",
+      "skill": "contrast",
+      "band": "B2",
+      "prerequisites": [],
+      "taskComplexity": "Which word is identified as the example?",
+      "linguisticComplexity": "Short target token in carrier; difficulty band is a curriculum slot",
+      "prompt": "Which word is identified as the example?",
+      "rationale": "The intended initial cluster is /tr/, not the dental onset.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b2-practice-4"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "three"
+          },
+          {
+            "id": "c",
+            "label": "free"
+          },
+          {
+            "id": "a",
+            "label": "tree"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b2-practice-5",
+      "title": "B2 connected speech 5",
+      "skill": "connected-speech",
+      "band": "B2",
+      "prerequisites": [],
+      "taskComplexity": "What did the speaker actually do?",
+      "linguisticComplexity": "Original general-English discourse, 22 words",
+      "prompt": "What did the speaker actually do?",
+      "rationale": "“Could have left” describes an unrealized alternative.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b2-practice-5"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "Left without the parcel"
+          },
+          {
+            "id": "a",
+            "label": "Took the parcel upstairs"
+          },
+          {
+            "id": "b",
+            "label": "Left the parcel on the desk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b2-practice-6",
+      "title": "B2 inference 6",
+      "skill": "inference",
+      "band": "B2",
+      "prerequisites": [],
+      "taskComplexity": "Why does the speaker prefer the smaller room?",
+      "linguisticComplexity": "Original general-English discourse, 35 words",
+      "prompt": "Why does the speaker prefer the smaller room?",
+      "rationale": "The preference follows the account of the previous difficulty.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b2-practice-6"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "a",
+            "label": "Previous use of the larger room caused practical problems"
+          },
+          {
+            "id": "b",
+            "label": "The larger room is definitely booked"
+          },
+          {
+            "id": "c",
+            "label": "Fewer people are expected this time"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b2-transfer-1",
+      "title": "B2 detail 1",
+      "skill": "detail",
+      "band": "B2",
+      "prerequisites": [],
+      "taskComplexity": "What changes this week?",
+      "linguisticComplexity": "Original general-English discourse, 21 words",
+      "prompt": "What changes this week?",
+      "rationale": "The website changes later.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b2-transfer-1"
+      ],
+      "acceptedVariants": [],
+      "tier": "transfer",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "The website"
+          },
+          {
+            "id": "c",
+            "label": "Both the signs and website"
+          },
+          {
+            "id": "a",
+            "label": "The signs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-b2-transfer-2",
+      "title": "B2 contrast 2",
+      "skill": "contrast",
+      "band": "B2",
+      "prerequisites": [],
+      "taskComplexity": "What was the final word?",
+      "linguisticComplexity": "Short target token in carrier; difficulty band is a curriculum slot",
+      "prompt": "What was the final word?",
+      "rationale": "The intended sound starts with a dental fricative.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-b2-transfer-2"
+      ],
+      "acceptedVariants": [],
+      "tier": "transfer",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "free"
+          },
+          {
+            "id": "a",
+            "label": "three"
+          },
+          {
+            "id": "b",
+            "label": "tree"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-c1-practice-1",
+      "title": "C1 detail 1",
+      "skill": "detail",
+      "band": "C1",
+      "prerequisites": [],
+      "taskComplexity": "Which facility is included in the trial?",
+      "linguisticComplexity": "Original general-English discourse, 28 words",
+      "prompt": "Which facility is included in the trial?",
+      "rationale": "The speaker explicitly excludes desk services.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-c1-practice-1"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "Desk services"
+          },
+          {
+            "id": "c",
+            "label": "Both facilities"
+          },
+          {
+            "id": "a",
+            "label": "The reading room"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-c1-practice-2",
+      "title": "C1 gist 2",
+      "skill": "gist",
+      "band": "C1",
+      "prerequisites": [],
+      "taskComplexity": "Which summary best captures the proposal?",
+      "linguisticComplexity": "Original general-English discourse, 42 words",
+      "prompt": "Which summary best captures the proposal?",
+      "rationale": "The speaker treats the survey as limited evidence and proposes a broader trial.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-c1-practice-2"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "Reject the survey and keep the schedule unchanged"
+          },
+          {
+            "id": "a",
+            "label": "Trial the change and seek views beyond current users"
+          },
+          {
+            "id": "b",
+            "label": "Use the survey as a mandate for permanent changes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-c1-practice-3",
+      "title": "C1 contrast 3",
+      "skill": "contrast",
+      "band": "C1",
+      "prerequisites": [],
+      "taskComplexity": "Which repeated word did you hear?",
+      "linguisticComplexity": "Short target token in carrier; difficulty band is a curriculum slot",
+      "prompt": "Which repeated word did you hear?",
+      "rationale": "The intended final consonant is dental. Varieties can differ in the vowel.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-c1-practice-3"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "a",
+            "label": "path"
+          },
+          {
+            "id": "b",
+            "label": "pass"
+          },
+          {
+            "id": "c",
+            "label": "part"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-c1-practice-4",
+      "title": "C1 contrast 4",
+      "skill": "contrast",
+      "band": "C1",
+      "prerequisites": [],
+      "taskComplexity": "Which target word does the speaker name?",
+      "linguisticComplexity": "Short target token in carrier; difficulty band is a curriculum slot",
+      "prompt": "Which target word does the speaker name?",
+      "rationale": "The intended contrast concerns the vowel and the final voicing.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-c1-practice-4"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "live"
+          },
+          {
+            "id": "c",
+            "label": "leaf"
+          },
+          {
+            "id": "a",
+            "label": "leave"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-c1-practice-5",
+      "title": "C1 connected speech 5",
+      "skill": "connected-speech",
+      "band": "C1",
+      "prerequisites": [],
+      "taskComplexity": "How does the speaker revise the listener’s likely impression?",
+      "linguisticComplexity": "Original general-English discourse, 23 words",
+      "prompt": "How does the speaker revise the listener’s likely impression?",
+      "rationale": "The initial phrase introduces a possible inference, which the rest corrects.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-c1-practice-5"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "The trial took place at every site"
+          },
+          {
+            "id": "a",
+            "label": "An impression is raised and then corrected"
+          },
+          {
+            "id": "b",
+            "label": "The plan was abandoned and later restored"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-c1-practice-6",
+      "title": "C1 inference 6",
+      "skill": "inference",
+      "band": "C1",
+      "prerequisites": [],
+      "taskComplexity": "What conclusion does the speaker support?",
+      "linguisticComplexity": "Original general-English discourse, 38 words",
+      "prompt": "What conclusion does the speaker support?",
+      "rationale": "The speaker values the learning while rejecting unchanged repetition.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-c1-practice-6"
+      ],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "a",
+            "label": "Revise the trial using what it revealed"
+          },
+          {
+            "id": "b",
+            "label": "Repeat the same trial to confirm success"
+          },
+          {
+            "id": "c",
+            "label": "Abandon the service because the trial failed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-c1-transfer-1",
+      "title": "C1 detail 1",
+      "skill": "detail",
+      "band": "C1",
+      "prerequisites": [],
+      "taskComplexity": "Which area stays open?",
+      "linguisticComplexity": "Original general-English discourse, 17 words",
+      "prompt": "Which area stays open?",
+      "rationale": "The first sentence restricts access to the upstairs area.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-c1-transfer-1"
+      ],
+      "acceptedVariants": [],
+      "tier": "transfer",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "The downstairs printers"
+          },
+          {
+            "id": "c",
+            "label": "Both areas"
+          },
+          {
+            "id": "a",
+            "label": "The upstairs study area"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diag-c1-transfer-2",
+      "title": "C1 contrast 2",
+      "skill": "contrast",
+      "band": "C1",
+      "prerequisites": [],
+      "taskComplexity": "Which word closes the caption?",
+      "linguisticComplexity": "Short target token in carrier; difficulty band is a curriculum slot",
+      "prompt": "Which word closes the caption?",
+      "rationale": "The intended final consonant is voiceless.",
+      "certification": {
+        "Cambridge": "General listening construct training"
+      },
+      "review": "pending-expert",
+      "references": [
+        "diag-c1-transfer-2"
+      ],
+      "acceptedVariants": [],
+      "tier": "transfer",
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "live"
+          },
+          {
+            "id": "a",
+            "label": "leaf"
+          },
+          {
+            "id": "b",
+            "label": "leave"
+          }
+        ]
+      }
+    }
+  ]
+}

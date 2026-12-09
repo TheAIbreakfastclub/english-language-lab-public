@@ -1,0 +1,1152 @@
+{
+  "schemaVersion": 1,
+  "revision": "j6-1",
+  "sessions": [
+    {
+      "id": "toeic-lr",
+      "profile": "toeic-lr",
+      "title": "An afternoon at the community centre",
+      "band": "B1",
+      "groups": [
+        {
+          "id": "turn",
+          "label": "Question and response",
+          "audio": [
+            "cert-turn-1"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "reply",
+              "format": "question-response",
+              "skill": "turn selection",
+              "prompt": "Choose the reply.",
+              "explanation": "The speaker asks for a choice between two times. The other replies name a place or describe the keys.",
+              "answer": {
+                "kind": "choice",
+                "correct": "b",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "At the front desk."
+                  },
+                  {
+                    "id": "b",
+                    "label": "After lunch, if that works."
+                  },
+                  {
+                    "id": "c",
+                    "label": "The keys are new."
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Select a pragmatically appropriate reply",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            }
+          ],
+          "documentWords": 11
+        },
+        {
+          "id": "visit",
+          "label": "Conversation",
+          "audio": [
+            "cert-visit-1"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "room",
+              "format": "conversation",
+              "skill": "detail",
+              "prompt": "Which room should the visitor go to?",
+              "explanation": "Room Four was the old room; Room Six is the replacement.",
+              "answer": {
+                "kind": "choice",
+                "correct": "c",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "Room Four"
+                  },
+                  {
+                    "id": "b",
+                    "label": "The reception area"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Room Six"
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Retrieve stated information",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            },
+            {
+              "id": "why",
+              "format": "conversation",
+              "skill": "detail",
+              "prompt": "Why did the room change?",
+              "explanation": "The receptionist names a broken projector. The start time is unchanged.",
+              "answer": {
+                "kind": "choice",
+                "correct": "a",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "The projector is broken."
+                  },
+                  {
+                    "id": "b",
+                    "label": "The visitor arrived late."
+                  },
+                  {
+                    "id": "c",
+                    "label": "The class starts later."
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Retrieve stated information",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            }
+          ],
+          "documentWords": 34
+        },
+        {
+          "id": "closing",
+          "label": "Talk",
+          "audio": [
+            "cert-closing-1"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "door",
+              "format": "talk",
+              "skill": "detail",
+              "prompt": "Where should evening participants go?",
+              "explanation": "Evening classes still run through the side entrance; the main desk stays closed until tomorrow.",
+              "answer": {
+                "kind": "choice",
+                "correct": "b",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "The main desk"
+                  },
+                  {
+                    "id": "b",
+                    "label": "The side entrance"
+                  },
+                  {
+                    "id": "c",
+                    "label": "The usual classroom first"
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Retrieve stated information",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            }
+          ],
+          "documentWords": 31
+        }
+      ],
+      "coverage": "format-practice"
+    },
+    {
+      "id": "toeic-sw",
+      "profile": "toeic-sw",
+      "title": "Leave a useful reply",
+      "band": "B1",
+      "groups": [
+        {
+          "id": "reply",
+          "label": "Spoken reply",
+          "audio": [
+            "cert-reply-1"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "spoken",
+              "format": "spoken-response",
+              "skill": "spoken production",
+              "prompt": "Reply with a time, a place and one practical detail.",
+              "answer": {
+                "kind": "manual",
+                "rubric": [
+                  "Clear time and place.",
+                  "Reply addresses the constraint."
+                ]
+              },
+              "explanation": "A helpful reply confirms a feasible time before three and a place near the station.",
+              "partner": false,
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Produce and manually review a spoken response",
+              "taskComplexity": "Manual checklist; no automated grade"
+            }
+          ],
+          "documentWords": 20
+        }
+      ],
+      "coverage": "construct-training"
+    },
+    {
+      "id": "toefl-ibt-2026-01",
+      "profile": "toefl-ibt-2026-01",
+      "title": "A campus garden project",
+      "band": "B2",
+      "groups": [
+        {
+          "id": "listen-choose",
+          "label": "Listen and Choose a Response",
+          "audio": [
+            "cert-listen-choose-1"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "response",
+              "format": "listen-choose-response",
+              "skill": "turn selection",
+              "prompt": "Choose a suitable reply.",
+              "explanation": "The question asks about supplies; location and a past visit do not answer it.",
+              "answer": {
+                "kind": "choice",
+                "correct": "b",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "The garden is behind the hall."
+                  },
+                  {
+                    "id": "b",
+                    "label": "They have spare pairs, so you can borrow some."
+                  },
+                  {
+                    "id": "c",
+                    "label": "I went there on Tuesday."
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Select a pragmatically appropriate reply",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            }
+          ],
+          "documentWords": 11
+        },
+        {
+          "id": "announce",
+          "label": "Listen to an Announcement",
+          "audio": [
+            "cert-announce-1"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "rain",
+              "format": "announcement",
+              "skill": "detail",
+              "prompt": "What happens even if it rains?",
+              "explanation": "Either way applies to the exchange, while the meeting place depends on the weather.",
+              "answer": {
+                "kind": "choice",
+                "correct": "c",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "Outdoor gardening"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Posting the forecast"
+                  },
+                  {
+                    "id": "c",
+                    "label": "The seed exchange"
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Retrieve stated information",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            }
+          ],
+          "documentWords": 29
+        },
+        {
+          "id": "study",
+          "label": "Listen to an Academic Talk",
+          "audio": [
+            "cert-study-1-part-1",
+            "cert-study-1-part-2"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "claim",
+              "format": "academic-talk",
+              "skill": "inference",
+              "prompt": "Which conclusion does the speaker support?",
+              "explanation": "The researchers measured local midday conditions. The speaker explicitly limits any citywide or overnight inference.",
+              "answer": {
+                "kind": "choice",
+                "correct": "a",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "Local shade helped at midday."
+                  },
+                  {
+                    "id": "b",
+                    "label": "Young trees give no shade."
+                  },
+                  {
+                    "id": "c",
+                    "label": "Trees lowered overnight city temperatures."
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Extended connected discourse and qualifications",
+              "cognitiveDemand": "Connect cues and qualify a conclusion",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            },
+            {
+              "id": "next",
+              "format": "academic-talk",
+              "skill": "detail",
+              "prompt": "What is needed to address the wider question?",
+              "explanation": "The last sentence calls for measurements across both sites and times.",
+              "answer": {
+                "kind": "choice",
+                "correct": "b",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "A longer wait at one bus stop"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Measurements at multiple sites and times"
+                  },
+                  {
+                    "id": "c",
+                    "label": "A count of the branches only"
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Extended connected discourse and qualifications",
+              "cognitiveDemand": "Retrieve stated information",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            }
+          ],
+          "documentWords": 99
+        },
+        {
+          "id": "repeat",
+          "label": "Listen and Repeat",
+          "audio": [
+            "cert-repeat-1"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "repeat",
+              "format": "listen-repeat",
+              "skill": "spoken production",
+              "prompt": "Listen, repeat and compare your recording.",
+              "answer": {
+                "kind": "manual",
+                "rubric": [
+                  "Key words are present.",
+                  "Phrase groups are understandable."
+                ]
+              },
+              "explanation": "Use the reference to compare phrasing. No phonetic score is generated.",
+              "partner": false,
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Produce and manually review a spoken response",
+              "taskComplexity": "Manual checklist; no automated grade"
+            }
+          ],
+          "documentWords": 10
+        },
+        {
+          "id": "interview",
+          "label": "Take an Interview",
+          "audio": [
+            "cert-interview-1"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "answer",
+              "format": "interview",
+              "skill": "spoken production",
+              "prompt": "Give one example and explain why it is useful.",
+              "answer": {
+                "kind": "manual",
+                "rubric": [
+                  "Specific example.",
+                  "Reason connected to the example."
+                ]
+              },
+              "explanation": "The answer should develop a reason rather than simply name a place.",
+              "partner": false,
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Produce and manually review a spoken response",
+              "taskComplexity": "Manual checklist; no automated grade"
+            }
+          ],
+          "documentWords": 14
+        }
+      ],
+      "coverage": "format-practice"
+    },
+    {
+      "id": "cambridge-a2-key",
+      "profile": "cambridge-a2-key",
+      "title": "Lost property",
+      "band": "A2",
+      "groups": [
+        {
+          "id": "key",
+          "label": "Lost property",
+          "audio": [
+            "cert-key-1"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "where",
+              "format": "listening-mcq",
+              "skill": "detail",
+              "prompt": "Where is the scarf?",
+              "explanation": "The desk is the location; the station is the setting.",
+              "answer": {
+                "kind": "choice",
+                "correct": "a",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "At the station desk"
+                  },
+                  {
+                    "id": "b",
+                    "label": "On the train"
+                  },
+                  {
+                    "id": "c",
+                    "label": "At a shop"
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Retrieve stated information",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            }
+          ],
+          "documentWords": 20
+        }
+      ],
+      "coverage": "format-practice"
+    },
+    {
+      "id": "cambridge-b1-preliminary",
+      "profile": "cambridge-b1-preliminary",
+      "title": "Visiting the hall",
+      "band": "B1",
+      "groups": [
+        {
+          "id": "preliminary",
+          "label": "Visiting the hall",
+          "audio": [
+            "cert-preliminary-1"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "day",
+              "format": "sentence-completion",
+              "skill": "detail",
+              "prompt": "The talk will be on ___.",
+              "explanation": "Wednesday was the previous day, not the current plan.",
+              "answer": {
+                "kind": "slots",
+                "slots": [
+                  {
+                    "label": "Day",
+                    "accepted": [
+                      "thursday"
+                    ]
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Retrieve stated information",
+              "taskComplexity": "Constrained entries with enumerated variants"
+            },
+            {
+              "id": "gate",
+              "format": "sentence-completion",
+              "skill": "detail",
+              "prompt": "Use the ___ gate.",
+              "explanation": "Main door is mentioned as unavailable.",
+              "answer": {
+                "kind": "slots",
+                "slots": [
+                  {
+                    "label": "Gate",
+                    "accepted": [
+                      "garden"
+                    ]
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Retrieve stated information",
+              "taskComplexity": "Constrained entries with enumerated variants"
+            }
+          ],
+          "documentWords": 26
+        }
+      ],
+      "coverage": "format-practice"
+    },
+    {
+      "id": "cambridge-b2-first",
+      "profile": "cambridge-b2-first",
+      "title": "A shared neighbourhood space",
+      "band": "B2",
+      "groups": [
+        {
+          "id": "first",
+          "label": "A shared neighbourhood space",
+          "audio": [
+            "cert-first-1-part-1",
+            "cert-first-1-part-2"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "view",
+              "format": "viewpoint",
+              "skill": "attitude",
+              "prompt": "What is the speaker’s revised view?",
+              "explanation": "Attendance appears related to programme, not just opening hours.",
+              "answer": {
+                "kind": "choice",
+                "correct": "b",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "Reduce all opening hours"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Pair opening with organised activities"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Keep every evening identical"
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Extended connected discourse and qualifications",
+              "cognitiveDemand": "Interpret speaker stance",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            },
+            {
+              "id": "support",
+              "format": "viewpoint",
+              "skill": "inference",
+              "prompt": "How does the speaker propose helping smaller groups?",
+              "explanation": "A trial slot addresses the concern about groups with less capacity.",
+              "answer": {
+                "kind": "choice",
+                "correct": "c",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "Require a large event"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Move them to Thursdays only"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Try one reserved short slot"
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Extended connected discourse and qualifications",
+              "cognitiveDemand": "Connect cues and qualify a conclusion",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            }
+          ],
+          "documentWords": 100
+        }
+      ],
+      "coverage": "format-practice"
+    },
+    {
+      "id": "cambridge-c1-advanced",
+      "profile": "cambridge-c1-advanced",
+      "title": "What public surveys miss",
+      "band": "C1",
+      "groups": [
+        {
+          "id": "advanced",
+          "label": "What public surveys miss",
+          "audio": [
+            "cert-advanced-1-part-1",
+            "cert-advanced-1-part-2",
+            "cert-advanced-1-part-3"
+          ],
+          "sources": [],
+          "tasks": [
+            {
+              "id": "reservation",
+              "format": "viewpoint",
+              "skill": "attitude",
+              "prompt": "What is the main reservation?",
+              "explanation": "The issue is sampling, not dishonesty or feasibility.",
+              "answer": {
+                "kind": "choice",
+                "correct": "a",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "The survey misses a relevant group."
+                  },
+                  {
+                    "id": "b",
+                    "label": "The existing users answered dishonestly."
+                  },
+                  {
+                    "id": "c",
+                    "label": "The change is impossible to trial."
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Extended connected discourse and qualifications",
+              "cognitiveDemand": "Interpret speaker stance",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            },
+            {
+              "id": "proposal",
+              "format": "viewpoint",
+              "skill": "inference",
+              "prompt": "What does the speaker want to compare?",
+              "explanation": "A short trial lets the team compare opinions with behaviour before committing.",
+              "answer": {
+                "kind": "choice",
+                "correct": "b",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "Two desk locations"
+                  },
+                  {
+                    "id": "b",
+                    "label": "Stated preferences and real behaviour"
+                  },
+                  {
+                    "id": "c",
+                    "label": "Costs of two permanent changes"
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Extended connected discourse and qualifications",
+              "cognitiveDemand": "Connect cues and qualify a conclusion",
+              "taskComplexity": "Selected response with three plausible alternatives"
+            }
+          ],
+          "documentWords": 123
+        }
+      ],
+      "coverage": "format-practice"
+    },
+    {
+      "id": "cles-en-b1",
+      "profile": "cles-en-b1",
+      "title": "Plan a community reading event",
+      "band": "B1",
+      "groups": [
+        {
+          "id": "cles-b1",
+          "label": "Community event dossier",
+          "audio": [
+            "cert-cles-b1-1",
+            "cert-cles-b1-2"
+          ],
+          "sources": [
+            "Community room notice: Closed for maintenance this weekend.",
+            "Group brief: Ten participants, one needs step-free access, and the programme must start at two."
+          ],
+          "tasks": [
+            {
+              "id": "plan",
+              "format": "integrated-sources",
+              "skill": "synthesis",
+              "prompt": "Use the written notices and both audio sources. Which venue is unavailable for maintenance, and which remaining venue and capacity meet the group brief?",
+              "explanation": "The organiser’s park option is later. The volunteer gives both the time and capacity and confirms accessibility.",
+              "answer": {
+                "kind": "slots",
+                "slots": [
+                  {
+                    "label": "Venue under maintenance",
+                    "accepted": [
+                      "community room",
+                      "the community room"
+                    ]
+                  },
+                  {
+                    "label": "Venue",
+                    "accepted": [
+                      "library",
+                      "library room",
+                      "small room",
+                      "the library"
+                    ]
+                  },
+                  {
+                    "label": "Capacity",
+                    "accepted": [
+                      "12",
+                      "twelve"
+                    ]
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Combine explicit constraints across sources",
+              "taskComplexity": "Constrained entries with enumerated variants"
+            },
+            {
+              "id": "discuss",
+              "format": "spoken-message",
+              "skill": "spoken production",
+              "prompt": "Leave a voice message to a friend recommending a meeting plan and explaining why.",
+              "answer": {
+                "kind": "manual",
+                "rubric": [
+                  "Use evidence from both sources.",
+                  "Mention a capacity or weather constraint.",
+                  "State a feasible next step."
+                ]
+              },
+              "explanation": "The community room is unavailable. Use the library if the group fits and confirm numbers or propose a contingency.",
+              "partner": false,
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Produce and manually review a spoken response",
+              "taskComplexity": "Manual checklist; no automated grade"
+            }
+          ],
+          "documentWords": 71
+        }
+      ],
+      "coverage": "construct-training"
+    },
+    {
+      "id": "cles-en-b2",
+      "profile": "cles-en-b2",
+      "title": "Plan a community reading event",
+      "band": "B2",
+      "groups": [
+        {
+          "id": "cles-b2",
+          "label": "Community event dossier",
+          "audio": [
+            "cert-cles-b2-1",
+            "cert-cles-b2-2"
+          ],
+          "sources": [
+            "Community room notice: Closed for maintenance this weekend.",
+            "Group brief: Ten participants, one needs step-free access, and the programme must start at two."
+          ],
+          "tasks": [
+            {
+              "id": "plan",
+              "format": "integrated-sources",
+              "skill": "synthesis",
+              "prompt": "Use the written notices and both audio sources. Which venue is unavailable for maintenance, and which remaining venue and capacity meet the group brief?",
+              "explanation": "The organiser’s park option is later. The volunteer gives both the time and capacity and confirms accessibility.",
+              "answer": {
+                "kind": "slots",
+                "slots": [
+                  {
+                    "label": "Venue under maintenance",
+                    "accepted": [
+                      "community room",
+                      "the community room"
+                    ]
+                  },
+                  {
+                    "label": "Venue",
+                    "accepted": [
+                      "library",
+                      "library room",
+                      "small room",
+                      "the library"
+                    ]
+                  },
+                  {
+                    "label": "Capacity",
+                    "accepted": [
+                      "12",
+                      "twelve"
+                    ]
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Combine explicit constraints across sources",
+              "taskComplexity": "Constrained entries with enumerated variants"
+            },
+            {
+              "id": "discuss",
+              "format": "interaction",
+              "skill": "spoken interaction",
+              "prompt": "With a partner, compare the venue options, negotiate and agree a plan. Without a partner, prepare notes only.",
+              "answer": {
+                "kind": "manual",
+                "rubric": [
+                  "Use evidence from both sources.",
+                  "Mention a capacity or weather constraint.",
+                  "State a feasible next step."
+                ]
+              },
+              "explanation": "The community room is unavailable. Use the library if the group fits and confirm numbers or propose a contingency.",
+              "partner": true,
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Negotiate or plan with a partner",
+              "taskComplexity": "Manual checklist; no automated grade"
+            }
+          ],
+          "documentWords": 71
+        }
+      ],
+      "coverage": "construct-training"
+    },
+    {
+      "id": "cles-en-c1",
+      "profile": "cles-en-c1",
+      "title": "Plan a community reading event",
+      "band": "C1",
+      "groups": [
+        {
+          "id": "cles-c1",
+          "label": "Community event dossier",
+          "audio": [
+            "cert-cles-c1-1",
+            "cert-cles-c1-2"
+          ],
+          "sources": [
+            "Community room notice: Closed for maintenance this weekend.",
+            "Group brief: Ten participants, one needs step-free access, and the programme must start at two."
+          ],
+          "tasks": [
+            {
+              "id": "plan",
+              "format": "integrated-sources",
+              "skill": "synthesis",
+              "prompt": "Use the written notices and both audio sources. Which venue is unavailable for maintenance, and which remaining venue and capacity meet the group brief?",
+              "explanation": "The organiser’s park option is later. The volunteer gives both the time and capacity and confirms accessibility.",
+              "answer": {
+                "kind": "slots",
+                "slots": [
+                  {
+                    "label": "Venue under maintenance",
+                    "accepted": [
+                      "community room",
+                      "the community room"
+                    ]
+                  },
+                  {
+                    "label": "Venue",
+                    "accepted": [
+                      "library",
+                      "library room",
+                      "small room",
+                      "the library"
+                    ]
+                  },
+                  {
+                    "label": "Capacity",
+                    "accepted": [
+                      "12",
+                      "twelve"
+                    ]
+                  }
+                ]
+              },
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Combine explicit constraints across sources",
+              "taskComplexity": "Constrained entries with enumerated variants"
+            },
+            {
+              "id": "discuss",
+              "format": "interaction",
+              "skill": "spoken interaction",
+              "prompt": "Present a reasoned recommendation and negotiate a contingency in a group. Solo work is preparation only.",
+              "answer": {
+                "kind": "manual",
+                "rubric": [
+                  "Use evidence from both sources.",
+                  "Mention a capacity or weather constraint.",
+                  "State a feasible next step."
+                ]
+              },
+              "explanation": "The community room is unavailable. Use the library if the group fits and confirm numbers or propose a contingency.",
+              "partner": true,
+              "review": "pending-expert",
+              "linguisticComplexity": "Familiar vocabulary and mostly short clauses",
+              "cognitiveDemand": "Negotiate or plan with a partner",
+              "taskComplexity": "Manual checklist; no automated grade"
+            }
+          ],
+          "documentWords": 71
+        }
+      ],
+      "coverage": "construct-training"
+    }
+  ],
+  "references": [
+    {
+      "id": "cert-turn-1",
+      "script": "Would you rather pick up the keys now or after lunch?",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-turn-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-visit-1",
+      "script": "A visitor asks whether the beginner class is still in Room Four. The receptionist says it has moved to Room Six because the projector is broken. The class still begins at half past two.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-visit-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-closing-1",
+      "script": "The building will close at five today. Anyone booked for an evening class should use the side entrance, where a volunteer will check names. The main desk will reopen tomorrow morning.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-closing-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-reply-1",
+      "script": "I can meet Thursday after lunch, but I need to be back by three. Could we meet near the station?",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-reply-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-listen-choose-1",
+      "script": "Do we need to bring our own gloves to the garden?",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-listen-choose-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-announce-1",
+      "script": "On Saturday, the garden group will meet indoors if it rains. The seed exchange will happen either way. Check the notice board by the entrance for the room number.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-announce-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-repeat-1",
+      "script": "Please put the empty seed trays beside the small table.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-repeat-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-interview-1",
+      "script": "Tell us about a place where people in your neighbourhood can spend time outdoors.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-interview-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-key-1",
+      "script": "Your scarf is at the station desk. It is blue and has white stripes. You can collect it before five.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-key-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-preliminary-1",
+      "script": "We used to meet on Wednesday. This week the talk will be on Thursday. Enter through the garden gate because the main door is being painted.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-preliminary-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-cles-b1-1",
+      "script": "The park organiser says the covered space is only available after four, and rain is likely in the afternoon.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-cles-b1-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-cles-b1-2",
+      "script": "The library volunteer says the small room has step-free access and is available at two. It can hold twelve people, so you need to count the group before confirming.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-cles-b1-2.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-cles-b2-1",
+      "script": "The park organiser says the covered space is only available after four, and rain is likely in the afternoon.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-cles-b2-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-cles-b2-2",
+      "script": "The library volunteer says the small room has step-free access and is available at two. It can hold twelve people, so you need to count the group before confirming.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-cles-b2-2.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-cles-c1-1",
+      "script": "The park organiser says the covered space is only available after four, and rain is likely in the afternoon.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-cles-c1-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-cles-c1-2",
+      "script": "The library volunteer says the small room has step-free access and is available at two. It can hold twelve people, so you need to count the group before confirming.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-cles-c1-2.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-study-1-part-1",
+      "script": "People often say that planting more trees will automatically cool every part of a city. The study we are discussing asks a narrower question. Researchers compared two streets at midday. One had several mature trees with broad branches, and the other had young trees spaced far apart.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-study-1-part-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-study-1-part-2",
+      "script": "The largest difference was measured under the mature trees, not along the whole street. That matters for someone waiting for a bus, but it does not tell us how much cooler the city will be overnight. To answer that, we would need measurements at more sites and at different times of day.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-study-1-part-2.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-first-1-part-1",
+      "script": "I liked the idea of opening the hall every evening, but the first month made me rethink it. Tuesday was normally quiet, whereas people queued on Thursdays. At first I assumed the opening hours were to blame. Then volunteers told me that Thursdays were the only day with a regular programme.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-first-1-part-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-first-1-part-2",
+      "script": "I would keep the door open when a group has something planned, rather than expecting the building alone to attract people. That still leaves a problem for groups that cannot organise a large event. We could reserve one short slot a week for them and see whether people come.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-first-1-part-2.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-advanced-1-part-1",
+      "script": "When the library proposed a later opening time, most of the survey responses were positive. That sounds straightforward until you ask who responded. The form was handed out at the desk in the evening, so almost everyone who filled it in already used the library after work.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-advanced-1-part-1.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-advanced-1-part-2",
+      "script": "They had good reasons for wanting more time, and I would not discount those reasons. But the decision also affects people who cannot get there before closing at all, and the survey tells us very little about them. My suggestion is to try a small change for a month while collecting views outside the building.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-advanced-1-part-2.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    },
+    {
+      "id": "cert-advanced-1-part-3",
+      "script": "A trial will not settle every question, but at least it lets us compare what people say with what actually happens.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "cert-advanced-1-part-3.wav",
+      "provenance": "Original J6 script rendered with Debian Flite CMU US SLT."
+    }
+  ]
+}

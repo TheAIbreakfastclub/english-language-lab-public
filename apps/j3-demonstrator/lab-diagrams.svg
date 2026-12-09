@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280">
+  <title>Four simplified teaching diagrams for English sound contrasts</title>
+  <rect width="640" height="280" rx="8" fill="#f3ead6"/>
+  <path d="M320 10v260M10 140h620" stroke="#c7b394"/>
+  <g fill="#282326" font-family="Georgia,serif" font-size="21">
+    <text x="22" y="34">Dental airflow</text><text x="342" y="34">Voicing</text>
+    <text x="22" y="176">Vowel quality</text><text x="342" y="176">Lexical stress</text>
+  </g>
+  <g stroke="#483447" fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M37 67Q118 38 187 68l17 9-3 13m-156 30Q110 72 192 93"/>
+    <path d="M355 88h50q12-43 24 0t24 0t24 0h80M355 108h202"/>
+    <path d="M42 252Q92 204 205 208M42 252q109-27 163-26"/>
+    <path d="M356 212h88m22 0h63M356 247h63m22 0h88"/>
+  </g>
+  <g fill="#96406c"><circle cx="200" cy="90" r="6"/><circle cx="110" cy="215" r="7"/><circle cx="139" cy="232" r="7"/><circle cx="400" cy="203" r="7"/><circle cx="485" cy="238" r="7"/></g>
+  <path d="M212 89h43m-13-7 13 7-13 7" stroke="#96406c" fill="none" stroke-width="3"/>
+</svg>

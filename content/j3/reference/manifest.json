@@ -1,0 +1,100 @@
+{
+  "clip-a": {
+    "file": "clip-a.wav",
+    "script": "The word is thin.",
+    "sha256": "c31d2fda020bc9993e2e8a380e0ec07a0a964eaf0c5eb05e6fcbc67ac68f76ec",
+    "rateHz": 16000,
+    "durationSeconds": 1.36
+  },
+  "clip-b": {
+    "file": "clip-b.wav",
+    "script": "The word is tin.",
+    "sha256": "443b8961248d4292cc97ae73bf9df017c561669f5387c19c922a801732eed9ef",
+    "rateHz": 16000,
+    "durationSeconds": 1.34
+  },
+  "clip-c": {
+    "file": "clip-c.wav",
+    "script": "Write thin on the card.",
+    "sha256": "4b4d08d4d127f9f26f22628d8d9e5f6fb34fc6d1f68c8486e3b81a3a0b14e6a2",
+    "rateHz": 16000,
+    "durationSeconds": 1.765
+  },
+  "clip-d": {
+    "file": "clip-d.wav",
+    "script": "Write tin on the card.",
+    "sha256": "6384637667583681a8a8c317aeeabd23535fcbdbaadc894f3826d1b34cacdb86",
+    "rateHz": 16000,
+    "durationSeconds": 1.645
+  },
+  "clip-e": {
+    "file": "clip-e.wav",
+    "script": "Hi, this is Maya. My train is late. Could we meet outside the station at six instead? I will call when I get there.",
+    "sha256": "c3162eaebbc69399b34a9f867c300d5e2a26457c5646fab20dbc94a40aac249d",
+    "rateHz": 16000,
+    "durationSeconds": 7.385
+  },
+  "clip-f": {
+    "file": "clip-f.wav",
+    "script": "For Saturday, please bring your library card and the book you want to return. You can leave your bags at home.",
+    "sha256": "13c099cb27a5ebd01c33c00746fdff70b8e579dafbfcf4aff5f7ceea81d53df7",
+    "rateHz": 16000,
+    "durationSeconds": 6.355
+  },
+  "clip-g": {
+    "file": "clip-g.wav",
+    "script": "Hello. I would like to book a table for three people at seven this evening.",
+    "sha256": "98c0307cfcc95a03a0518c6b4a96f8b44aa3fb5f8f248ff8aae6733eb92d50f5",
+    "rateHz": 16000,
+    "durationSeconds": 4.51
+  },
+  "clip-h": {
+    "file": "clip-h.wav",
+    "script": "First, leave the box by the door. Next, ring the bell. After that, send me a message.",
+    "sha256": "3dd1a2012a8ac827731b5850e539527f8b34d1502a9409654ebb2eacd7a182cd",
+    "rateHz": 16000,
+    "durationSeconds": 5.93
+  },
+  "clip-i": {
+    "file": "clip-i.wav",
+    "script": "Could you open the window, please?",
+    "sha256": "b1a50cfcc98e4dd68436721d1d2c6cf630fb316610ba12aba41ab5dd5cbe8880",
+    "rateHz": 16000,
+    "durationSeconds": 2.24
+  },
+  "clip-j": {
+    "file": "clip-j.wav",
+    "script": "Hello, I am calling about our meeting tomorrow. I cannot make it at noon. What other time could work for you?",
+    "sha256": "3a51f70c71971e485d5c25e1a0c1975385e5239a3d5dc60312c7d7224d44dafe",
+    "rateHz": 16000,
+    "durationSeconds": 6.73
+  },
+  "clip-k": {
+    "file": "clip-k.wav",
+    "script": "The answer is three.",
+    "sha256": "a6ae5a3a36ed647f8ab80d3fa134ba79474dccf511b88c37c42a6bd213c7b0dc",
+    "rateHz": 16000,
+    "durationSeconds": 1.64
+  },
+  "clip-l": {
+    "file": "clip-l.wav",
+    "script": "Point to the tree.",
+    "sha256": "cc46d6fef81a2486c61fe45cf8a5d5ed56abf1c1e31f92482b7572e180b5fce0",
+    "rateHz": 16000,
+    "durationSeconds": 1.465
+  },
+  "clip-m": {
+    "file": "clip-m.wav",
+    "script": "Hi, the outdoor pool is closed today. Let us meet at the indoor pool instead. I will wait by the main door.",
+    "sha256": "3acd825515dd17bf62a5aee7b30ac7951bbc4fe9de5763a3eb30d3611e53e752",
+    "rateHz": 16000,
+    "durationSeconds": 6.76
+  },
+  "clip-n": {
+    "file": "clip-n.wav",
+    "script": "Your delivery will arrive at nine tomorrow morning. There are two boxes in your order.",
+    "sha256": "4c04fb15926f7c5d3275ba37049906d2a811ddcba40f6a9e9cea4acdf963526c",
+    "rateHz": 16000,
+    "durationSeconds": 5.1
+  }
+}

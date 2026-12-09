@@ -1,0 +1,86 @@
+{
+  "voicing-a": {
+    "file": "voicing-a.wav",
+    "script": "Say fan again.",
+    "sha256": "7e3abb6b01d90c485a2b1ea9793cdf2586229b9360872cbbf4fd039c80a23259",
+    "rateHz": 16000,
+    "durationSeconds": 1.515
+  },
+  "voicing-b": {
+    "file": "voicing-b.wav",
+    "script": "Say van again.",
+    "sha256": "7cd07d24e0444abb2aade4d51c477d9920800bb935ff6535be958c1b3d691898",
+    "rateHz": 16000,
+    "durationSeconds": 1.495
+  },
+  "voicing-c": {
+    "file": "voicing-c.wav",
+    "script": "I said fine.",
+    "sha256": "99a58642d9ce1e817799f715b63963699aa299151d8001415ee7b79efa9435ae",
+    "rateHz": 16000,
+    "durationSeconds": 1.23
+  },
+  "voicing-d": {
+    "file": "voicing-d.wav",
+    "script": "I said vine.",
+    "sha256": "6c0a3cf88a8fa0970224a9f30a14ccf472fa9f7415ba8a5dc709a77c795f6375",
+    "rateHz": 16000,
+    "durationSeconds": 1.17
+  },
+  "vowel-a": {
+    "file": "vowel-a.wav",
+    "script": "I can see the ship.",
+    "sha256": "adc2fd2f22a59da08a3cd3ab2666836b11a8fb72b39d47d1efc65f162e9a9e90",
+    "rateHz": 16000,
+    "durationSeconds": 1.495
+  },
+  "vowel-b": {
+    "file": "vowel-b.wav",
+    "script": "I can see the sheep.",
+    "sha256": "3ef96a08a7581b5646e1cbaac9d40c62341127c63cbd9dfd610ed130b716fa66",
+    "rateHz": 16000,
+    "durationSeconds": 1.57
+  },
+  "vowel-c": {
+    "file": "vowel-c.wav",
+    "script": "I heard the word live, as in live here.",
+    "sha256": "6e3bd020e310c259c22116737078db6bdf174c8dd608e4de5e2a4a5b8d435b0e",
+    "rateHz": 16000,
+    "durationSeconds": 2.545
+  },
+  "vowel-d": {
+    "file": "vowel-d.wav",
+    "script": "I heard the word leave, as in leave here.",
+    "sha256": "355a7140639a1692e76a3203acb0edb0c3a7f029af84aed89cd12f8e757e531f",
+    "rateHz": 16000,
+    "durationSeconds": 2.47
+  },
+  "stress-a": {
+    "file": "stress-a.wav",
+    "script": "I have a record.",
+    "sha256": "83d2f44b2cc4869b4ea7a78ad707cf4a7db3946fb36f54ecdf68a244e2629b60",
+    "rateHz": 16000,
+    "durationSeconds": 1.27
+  },
+  "stress-b": {
+    "file": "stress-b.wav",
+    "script": "Please record it now.",
+    "sha256": "7941499452b3013a5defe13aa90dab50a7ed259d824a51196a31d7d52a745e56",
+    "rateHz": 16000,
+    "durationSeconds": 1.685
+  },
+  "stress-c": {
+    "file": "stress-c.wav",
+    "script": "This is a present.",
+    "sha256": "2f2b027377b32d73b0b9b208e07c8b7e45ef78e0c0831aa3f94791ce7ea46e86",
+    "rateHz": 16000,
+    "durationSeconds": 1.225
+  },
+  "stress-d": {
+    "file": "stress-d.wav",
+    "script": "Please present it to us.",
+    "sha256": "dcf6d1c41b8e5af58e352667429db1f62e148e00691a67a93d59a3a28db269c1",
+    "rateHz": 16000,
+    "durationSeconds": 1.61
+  }
+}

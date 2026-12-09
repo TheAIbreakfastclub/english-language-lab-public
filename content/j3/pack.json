@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 3,
+  "revision": "j3-1",
+  "title": "English Language Lab J3",
+  "references": [
+    {
+      "id": "clip-a",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "The word is thin.",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-a.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-b",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "The word is tin.",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-b.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-c",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "Write thin on the card.",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-c.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-d",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "Write tin on the card.",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-d.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-e",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "Hi, this is Maya. My train is late. Could we meet outside the station at six instead? I will call when I get there.",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-e.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-f",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "For Saturday, please bring your library card and the book you want to return. You can leave your bags at home.",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-f.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-g",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "Hello. I would like to book a table for three people at seven this evening.",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-g.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-h",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "First, leave the box by the door. Next, ring the bell. After that, send me a message.",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-h.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-i",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "Could you open the window, please?",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-i.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-j",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "Hello, I am calling about our meeting tomorrow. I cannot make it at noon. What other time could work for you?",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-j.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-k",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "The answer is three.",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-k.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-l",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "Point to the tree.",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-l.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-m",
+      "script": "Hi, the outdoor pool is closed today. Let us meet at the indoor pool instead. I will wait by the main door.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "clip-m.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-n",
+      "script": "Your delivery will arrive at nine tomorrow morning. There are two boxes in your order.",
+      "origin": "synthetic-practice",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "assetPath": "clip-n.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "dental-practice",
+      "title": "Initial sound contrast",
+      "skill": "initial-contrast",
+      "band": "A2",
+      "taskComplexity": "Choose a heard word from two printed alternatives.",
+      "linguisticComplexity": "Short carrier phrase with one target word.",
+      "prompt": "Choose the word you heard.",
+      "rationale": "Compare the initial sounds in the two words. Play the examples again in practice.",
+      "references": [
+        "clip-a",
+        "clip-b",
+        "clip-c",
+        "clip-d"
+      ],
+      "answer": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "thin",
+            "label": "thin"
+          },
+          {
+            "id": "tin",
+            "label": "tin"
+          }
+        ],
+        "correct": "thin"
+      },
+      "certification": {
+        "Cambridge": "Short utterance, key word recognition"
+      },
+      "review": "pending-expert",
+      "prerequisites": [],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "trials": [
+        {
+          "reference": "clip-a",
+          "correct": "thin"
+        },
+        {
+          "reference": "clip-b",
+          "correct": "tin"
+        },
+        {
+          "reference": "clip-c",
+          "correct": "thin"
+        },
+        {
+          "reference": "clip-d",
+          "correct": "tin"
+        }
+      ],
+      "transfer": "dental-transfer"
+    },
+    {
+      "id": "station-gist",
+      "title": "Plans at the station",
+      "skill": "main-idea",
+      "band": "A2",
+      "taskComplexity": "Select the speaker’s purpose.",
+      "linguisticComplexity": "Short familiar message, common verbs.",
+      "prompt": "Why is Maya calling?",
+      "rationale": "She suggests a change to the meeting plan because the train is late.",
+      "references": [
+        "clip-e"
+      ],
+      "answer": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "change",
+            "label": "To change the meeting plan"
+          },
+          {
+            "id": "ask",
+            "label": "To ask for a train ticket"
+          },
+          {
+            "id": "cancel",
+            "label": "To cancel her trip"
+          }
+        ],
+        "correct": "change"
+      },
+      "certification": {
+        "TOEIC": "Purpose of a short everyday message"
+      },
+      "review": "pending-expert",
+      "prerequisites": [],
+      "acceptedVariants": [],
+      "tier": "practice",
+      "transfer": "gist-transfer"
+    },
+    {
+      "id": "list-details",
+      "title": "Community library announcement",
+      "skill": "key-detail",
+      "band": "A2",
+      "taskComplexity": "Select both spoken actions.",
+      "linguisticComplexity": "Two explicit details joined by and.",
+      "prompt": "Which two things does the speaker ask you to bring?",
+      "rationale": "Bring the returned book and your library card.",
+      "references": [
+        "clip-f"
+      ],
+      "answer": {
+        "kind": "selection",
+        "options": [
+          {
+            "id": "card",
+            "label": "Library card"
+          },
+          {
+            "id": "book",
+            "label": "Book to return"
+          },
+          {
+            "id": "bag",
+            "label": "Bag"
+          }
+        ],
+        "correct": [
+          "card",
+          "book"
+        ]
+      },
+      "certification": {
+        "CLES": "Identify relevant explicit information"
+      },
+      "review": "pending-expert",
+      "prerequisites": [],
+      "acceptedVariants": [],
+      "tier": "practice"
+    },
+    {
+      "id": "record-slots",
+      "title": "Book a table",
+      "skill": "key-detail",
+      "band": "A2",
+      "taskComplexity": "Fill in two literal details.",
+      "linguisticComplexity": "Short service exchange with a time and number.",
+      "prompt": "Enter the reservation time and the number of people.",
+      "rationale": "The reservation is at seven for three people.",
+      "references": [
+        "clip-g"
+      ],
+      "answer": {
+        "kind": "slots",
+        "slots": [
+          {
+            "label": "Time",
+            "accepted": [
+              "7",
+              "7 pm",
+              "seven",
+              "seven pm"
+            ]
+          },
+          {
+            "label": "People",
+            "accepted": [
+              "3",
+              "three"
+            ]
+          }
+        ]
+      },
+      "certification": {
+        "Cambridge": "Find information in a short familiar utterance"
+      },
+      "review": "pending-expert",
+      "prerequisites": [],
+      "acceptedVariants": [
+        "seven / 7 / 7 pm",
+        "three / 3"
+      ],
+      "tier": "practice",
+      "transfer": "details-transfer"
+    },
+    {
+      "id": "delivery-order",
+      "title": "Parcel instructions",
+      "skill": "sequence",
+      "band": "B1",
+      "taskComplexity": "Reconstruct three ordered actions.",
+      "linguisticComplexity": "Familiar procedural language with explicit ordering cues.",
+      "prompt": "Put the three actions in the order you hear.",
+      "rationale": "The speaker asks you to leave the box, ring the bell, then send a message.",
+      "references": [
+        "clip-h"
+      ],
+      "answer": {
+        "kind": "sequence",
+        "options": [
+          {
+            "id": "bell",
+            "label": "Ring the bell"
+          },
+          {
+            "id": "message",
+            "label": "Send a message"
+          },
+          {
+            "id": "box",
+            "label": "Leave the box"
+          }
+        ],
+        "correct": [
+          "box",
+          "bell",
+          "message"
+        ]
+      },
+      "certification": {
+        "TOEIC": "Following a short procedural message"
+      },
+      "review": "pending-expert",
+      "prerequisites": [],
+      "acceptedVariants": [],
+      "tier": "practice"
+    },
+    {
+      "id": "controlled-dictation",
+      "title": "A quick question",
+      "skill": "connected-speech",
+      "band": "B1",
+      "taskComplexity": "Write a short controlled phrase.",
+      "linguisticComplexity": "Common indirect request and reduced syllables in natural speech.",
+      "prompt": "Write the question you hear.",
+      "rationale": "The question is “Could you open the window, please?” Compare the word boundaries at normal speed.",
+      "references": [
+        "clip-i"
+      ],
+      "answer": {
+        "kind": "dictation",
+        "accepted": [
+          "could you open the window, please",
+          "could you open the window please"
+        ]
+      },
+      "certification": {
+        "CLES": "Recover a short phrase in context"
+      },
+      "review": "pending-expert",
+      "prerequisites": [],
+      "acceptedVariants": [
+        "Comma optional"
+      ],
+      "tier": "practice"
+    },
+    {
+      "id": "pilot-reply",
+      "title": "Leave a voice reply",
+      "skill": "spoken-reply",
+      "band": "B1",
+      "taskComplexity": "Respond to a familiar request and review one listening goal.",
+      "linguisticComplexity": "Short everyday voicemail.",
+      "prompt": "Leave a reply proposing an alternative time. Listen back and write a reflection.",
+      "rationale": "Check whether the new time is easy to understand and whether your message answers the request.",
+      "references": [
+        "clip-j"
+      ],
+      "answer": {
+        "kind": "manual",
+        "rubric": [
+          "Give a clear alternative time.",
+          "Listen for an understandable opening and key detail."
+        ]
+      },
+      "certification": {
+        "TOEFL": "Spoken response to a short prompt; practice construct only"
+      },
+      "review": "pending-expert",
+      "prerequisites": [],
+      "acceptedVariants": [],
+      "tier": "practice"
+    },
+    {
+      "id": "dental-transfer",
+      "title": "Unseen initial sound contrast",
+      "skill": "initial-contrast",
+      "band": "A2",
+      "taskComplexity": "Choose a heard word from two printed alternatives.",
+      "linguisticComplexity": "Short carrier phrase with one target word.",
+      "prompt": "Choose the word you heard.",
+      "rationale": "Compare the initial sounds in the two words. Play the examples again in practice.",
+      "references": [
+        "clip-k",
+        "clip-l"
+      ],
+      "answer": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "three",
+            "label": "three"
+          },
+          {
+            "id": "tree",
+            "label": "tree"
+          }
+        ],
+        "correct": "three"
+      },
+      "certification": {
+        "Cambridge": "Short utterance, key word recognition"
+      },
+      "review": "pending-expert",
+      "prerequisites": [
+        "dental-practice"
+      ],
+      "acceptedVariants": [],
+      "tier": "transfer",
+      "trials": [
+        {
+          "reference": "clip-k",
+          "correct": "three"
+        },
+        {
+          "reference": "clip-l",
+          "correct": "tree"
+        }
+      ]
+    },
+    {
+      "id": "gist-transfer",
+      "title": "Change at the pool",
+      "skill": "main-idea",
+      "band": "A2",
+      "taskComplexity": "Select the speaker’s purpose.",
+      "linguisticComplexity": "Short familiar message, common verbs.",
+      "prompt": "Why is the speaker calling?",
+      "rationale": "The outdoor pool is closed, so the speaker suggests a different meeting place.",
+      "references": [
+        "clip-m"
+      ],
+      "answer": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "change",
+            "label": "To suggest a different meeting place"
+          },
+          {
+            "id": "ask",
+            "label": "To ask for a lift"
+          },
+          {
+            "id": "time",
+            "label": "To check the opening time"
+          }
+        ],
+        "correct": "change"
+      },
+      "certification": {
+        "TOEIC": "Purpose of a short everyday message"
+      },
+      "review": "pending-expert",
+      "prerequisites": [
+        "station-gist"
+      ],
+      "acceptedVariants": [],
+      "tier": "transfer"
+    },
+    {
+      "id": "details-transfer",
+      "title": "A delivery message",
+      "skill": "key-detail",
+      "band": "A2",
+      "taskComplexity": "Fill in two literal details.",
+      "linguisticComplexity": "Short service exchange with a time and number.",
+      "prompt": "Enter the delivery time and number of boxes.",
+      "rationale": "The delivery is at nine with two boxes.",
+      "references": [
+        "clip-n"
+      ],
+      "answer": {
+        "kind": "slots",
+        "slots": [
+          {
+            "label": "Time",
+            "accepted": [
+              "9",
+              "9 am",
+              "nine",
+              "nine am"
+            ]
+          },
+          {
+            "label": "Boxes",
+            "accepted": [
+              "2",
+              "two"
+            ]
+          }
+        ]
+      },
+      "certification": {
+        "Cambridge": "Find information in a short familiar utterance"
+      },
+      "review": "pending-expert",
+      "prerequisites": [
+        "record-slots"
+      ],
+      "acceptedVariants": [
+        "Written numbers and digits are accepted."
+      ],
+      "tier": "transfer"
+    }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 3,
+  "revision": "listening-j5",
+  "title": "J5 Listening",
+  "references": [
+    {
+      "id": "clip-e",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "Hi, this is Maya. My train is late. Could we meet outside the station at six instead? I will call when I get there.",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-e.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "clip-f",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "For Saturday, please bring your library card and the book you want to return. You can leave your bags at home.",
+      "origin": "synthetic-practice",
+      "assetPath": "clip-f.wav",
+      "provenance": "Original J3 scripts rendered with Debian Flite 2.2-7, SLT."
+    },
+    {
+      "id": "listen-03",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "Please leave your keys on the small table by the door.",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-03.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-04",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "Could I have an ice cream, please?",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-04.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-05",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "I need to get to the station before eight.",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-05.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-06",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "On Friday we meet at the north entrance at nine fifteen. Bring water. Lucy will bring the maps.",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-06.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-07",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "The morning workshop is full. There are places at two, but only if you register before noon.",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-07.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-08",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "I brought my umbrella, but look at the sky now. Let us sit outside while we can.",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-08.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-09",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "Did you ask her to leave it on the desk, or did you ask her to bring it back?",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-09.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-10",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "At first we thought the late buses were the problem. But when we watched the queue, most passengers arrived on time and waited to pay. We decided to test a faster way to buy tickets.",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-10.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-11",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "We can use the courtyard if the forecast holds. I have kept the indoor room on the booking, just in case.",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-11.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-12",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "The meeting has moved from Tuesday to Thursday. The start stays at six. Most of the agenda is unchanged, but we will discuss the budget first so Kim can leave early.",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-12.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-13",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "The trial did shorten journeys, but only for people who already lived near a stop. That is a benefit worth keeping. It is not, on its own, evidence that the route serves the whole town better.",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-13.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-14",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "The survey suggests people want a later closing time. The awkward part is that we sent it mostly to people who already visit in the evening. Before changing the hours, I would ask people who currently cannot come at all.",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-14.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-15",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "The path is open again, though it is narrower by the river. We could put up a sign now, which would help people plan. Widening it is a separate decision and should wait until we know how often people use it.",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-15.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    },
+    {
+      "id": "listen-16",
+      "speakerId": "flite-cmu-us-slt",
+      "variety": "en-US synthetic",
+      "script": "I would not call the first attempt a failure. We learned which instructions caused confusion. Still, I would not repeat it unchanged just because most people eventually got through.",
+      "origin": "synthetic-practice",
+      "assetPath": "listen-16.wav",
+      "provenance": "Original J5 script; Debian Flite CMU US SLT"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "listen-01",
+      "title": "Gist · 01",
+      "skill": "gist",
+      "band": "A2",
+      "prerequisites": [],
+      "taskComplexity": "Why is Maya calling?",
+      "linguisticComplexity": "Short familiar clauses and concrete detail.",
+      "prompt": "Why is Maya calling?",
+      "rationale": "She gives a new place and time. A late train is the reason, not the purpose.",
+      "certification": {
+        "TOEIC": "Construct practice: gist"
+      },
+      "review": "pending-expert",
+      "references": [
+        "clip-e"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "To ask for a ticket"
+          },
+          {
+            "id": "c",
+            "label": "To cancel her trip"
+          },
+          {
+            "id": "a",
+            "label": "To change the meeting plan"
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-02",
+      "title": "Detail · 02",
+      "skill": "detail",
+      "band": "A2",
+      "prerequisites": [],
+      "taskComplexity": "What should you bring back?",
+      "linguisticComplexity": "Short familiar clauses and concrete detail.",
+      "prompt": "What should you bring back?",
+      "rationale": "The book is being returned. The card is needed, and bags stay at home.",
+      "certification": {
+        "Cambridge": "Construct practice: detail"
+      },
+      "review": "pending-expert",
+      "references": [
+        "clip-f"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "A new library card"
+          },
+          {
+            "id": "a",
+            "label": "The book"
+          },
+          {
+            "id": "b",
+            "label": "A bag"
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-03",
+      "title": "Partial dictation · 03",
+      "skill": "partial-dictation",
+      "band": "A2",
+      "prerequisites": [],
+      "taskComplexity": "Complete: Please leave your keys on the ___ by the door.",
+      "linguisticComplexity": "Short familiar clauses and concrete detail.",
+      "prompt": "Complete: Please leave your keys on the ___ by the door.",
+      "rationale": "The noun phrase identifies which table.",
+      "certification": {
+        "CLES": "Construct practice: partial-dictation"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-03"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "slots",
+        "slots": [
+          {
+            "label": "Missing words",
+            "accepted": [
+              "small table"
+            ]
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-04",
+      "title": "Word segmentation · 04",
+      "skill": "word-segmentation",
+      "band": "A2",
+      "prerequisites": [],
+      "taskComplexity": "Select the words you heard between “have” and “please”.",
+      "linguisticComplexity": "Short familiar clauses and concrete detail.",
+      "prompt": "Select the words you heard between “have” and “please”.",
+      "rationale": "The context is ordering food. “An ice” and “a nice” can sound close. The familiar food phrase “an ice cream” makes sense after “have” here.",
+      "certification": {
+        "Cambridge": "Construct practice: word-segmentation"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-04"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "a nice cream"
+          },
+          {
+            "id": "c",
+            "label": "an iced drink"
+          },
+          {
+            "id": "a",
+            "label": "an ice cream"
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-05",
+      "title": "Weak forms · 05",
+      "skill": "weak-forms",
+      "band": "B1",
+      "prerequisites": [],
+      "taskComplexity": "Complete: I need ___ get ___ the station.",
+      "linguisticComplexity": "Familiar clauses with sequencing or an explicit condition.",
+      "prompt": "Complete: I need ___ get ___ the station.",
+      "rationale": "Both gaps are “to”. In many natural realizations this function word is reduced; the synthetic clip does not establish a natural reduction.",
+      "certification": {
+        "CLES": "Construct practice: weak-forms"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-05"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "slots",
+        "slots": [
+          {
+            "label": "First gap",
+            "accepted": [
+              "to"
+            ]
+          },
+          {
+            "label": "Second gap",
+            "accepted": [
+              "to"
+            ]
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-06",
+      "title": "Note taking · 06",
+      "skill": "note-taking",
+      "band": "B1",
+      "prerequisites": [],
+      "taskComplexity": "Make brief notes: entrance, time, and what you should bring.",
+      "linguisticComplexity": "Familiar clauses with sequencing or an explicit condition.",
+      "prompt": "Make brief notes: entrance, time, and what you should bring.",
+      "rationale": "Lucy brings the maps. The listener is asked to bring water.",
+      "certification": {
+        "TOEIC": "Construct practice: note-taking"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-06"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "slots",
+        "slots": [
+          {
+            "label": "Entrance",
+            "accepted": [
+              "north",
+              "north entrance"
+            ]
+          },
+          {
+            "label": "Time",
+            "accepted": [
+              "9:15",
+              "nine fifteen",
+              "quarter past nine"
+            ]
+          },
+          {
+            "label": "Bring",
+            "accepted": [
+              "water"
+            ]
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-07",
+      "title": "Detail · 07",
+      "skill": "detail",
+      "band": "B1",
+      "prerequisites": [],
+      "taskComplexity": "What must someone do to get an afternoon place?",
+      "linguisticComplexity": "Familiar clauses with sequencing or an explicit condition.",
+      "prompt": "What must someone do to get an afternoon place?",
+      "rationale": "Two is the start time, not the booking deadline.",
+      "certification": {
+        "TOEIC": "Construct practice: detail"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-07"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "Arrive before noon"
+          },
+          {
+            "id": "c",
+            "label": "Wait until two to register"
+          },
+          {
+            "id": "a",
+            "label": "Register before noon"
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-08",
+      "title": "Inference · 08",
+      "skill": "inference",
+      "band": "B1",
+      "prerequisites": [],
+      "taskComplexity": "What does the speaker most likely want to do now?",
+      "linguisticComplexity": "Familiar clauses with sequencing or an explicit condition.",
+      "prompt": "What does the speaker most likely want to do now?",
+      "rationale": "The speaker contrasts the precaution with current conditions. “While we can” implies the weather might change.",
+      "certification": {
+        "Cambridge": "Construct practice: inference"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-08"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "Buy an umbrella"
+          },
+          {
+            "id": "a",
+            "label": "Take advantage of a break in the weather"
+          },
+          {
+            "id": "b",
+            "label": "Go inside immediately"
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-09",
+      "title": "Connected speech · 09",
+      "skill": "connected-speech",
+      "band": "B2",
+      "prerequisites": [],
+      "taskComplexity": "Write the first action proposed.",
+      "linguisticComplexity": "Contrasts across clauses and decisions supported by context.",
+      "prompt": "Write the first action proposed.",
+      "rationale": "The first action ends at “desk”. The second action contrasts with it after “or”.",
+      "certification": {
+        "CLES": "Construct practice: connected-speech"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-09"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "dictation",
+        "accepted": [
+          "leave it on the desk",
+          "to leave it on the desk"
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-10",
+      "title": "Gist · 10",
+      "skill": "gist",
+      "band": "B2",
+      "prerequisites": [],
+      "taskComplexity": "Which summary best reflects the decision?",
+      "linguisticComplexity": "Contrasts across clauses and decisions supported by context.",
+      "prompt": "Which summary best reflects the decision?",
+      "rationale": "Late buses were an initial hypothesis. The observation changed the decision.",
+      "certification": {
+        "TOEFL": "Construct practice: gist"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-10"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "Add buses because they arrive late"
+          },
+          {
+            "id": "c",
+            "label": "Ask passengers to arrive earlier"
+          },
+          {
+            "id": "a",
+            "label": "Improve ticket purchasing after observing the queue"
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-11",
+      "title": "Inference · 11",
+      "skill": "inference",
+      "band": "B2",
+      "prerequisites": [],
+      "taskComplexity": "Why is the indoor room still booked?",
+      "linguisticComplexity": "Contrasts across clauses and decisions supported by context.",
+      "prompt": "Why is the indoor room still booked?",
+      "rationale": "“Just in case” marks a contingency. The courtyard is still possible.",
+      "certification": {
+        "Cambridge": "Construct practice: inference"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-11"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "The event will be held indoors regardless"
+          },
+          {
+            "id": "a",
+            "label": "It is a backup if the weather changes"
+          },
+          {
+            "id": "b",
+            "label": "The courtyard is already unavailable"
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-12",
+      "title": "Note taking · 12",
+      "skill": "note-taking",
+      "band": "B2",
+      "prerequisites": [],
+      "taskComplexity": "Note the new day, what stays fixed, and the first agenda item.",
+      "linguisticComplexity": "Contrasts across clauses and decisions supported by context.",
+      "prompt": "Note the new day, what stays fixed, and the first agenda item.",
+      "rationale": "Thursday replaces Tuesday; six remains fixed; the budget moves to the start.",
+      "certification": {
+        "TOEIC": "Construct practice: note-taking"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-12"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "slots",
+        "slots": [
+          {
+            "label": "Day",
+            "accepted": [
+              "thursday"
+            ]
+          },
+          {
+            "label": "Time",
+            "accepted": [
+              "6",
+              "six",
+              "6 pm"
+            ]
+          },
+          {
+            "label": "First item",
+            "accepted": [
+              "budget",
+              "the budget"
+            ]
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-13",
+      "title": "Inference · 13",
+      "skill": "inference",
+      "band": "C1",
+      "prerequisites": [],
+      "taskComplexity": "Which claim would the speaker reject?",
+      "linguisticComplexity": "Qualified claims, pragmatic stance and evidence limits.",
+      "prompt": "Which claim would the speaker reject?",
+      "rationale": "The speaker accepts the local benefit but rejects extrapolating it to the whole town.",
+      "certification": {
+        "TOEFL": "Construct practice: inference"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-13"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "Some people benefited"
+          },
+          {
+            "id": "c",
+            "label": "The benefit is worth preserving"
+          },
+          {
+            "id": "a",
+            "label": "Shorter trips prove the route serves everyone better"
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-14",
+      "title": "Gist · 14",
+      "skill": "gist",
+      "band": "C1",
+      "prerequisites": [],
+      "taskComplexity": "What is the main recommendation?",
+      "linguisticComplexity": "Qualified claims, pragmatic stance and evidence limits.",
+      "prompt": "What is the main recommendation?",
+      "rationale": "The sample favours existing evening users; the proposal is to consult people excluded by current hours.",
+      "certification": {
+        "CLES": "Construct practice: gist"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-14"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "c",
+            "label": "Survey frequent evening visitors again"
+          },
+          {
+            "id": "a",
+            "label": "Ask a group the survey may have missed before deciding"
+          },
+          {
+            "id": "b",
+            "label": "Extend the hours based on the survey alone"
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-15",
+      "title": "Note taking · 15",
+      "skill": "note-taking",
+      "band": "C1",
+      "prerequisites": [],
+      "taskComplexity": "Note the immediate action, the deferred action and the evidence needed.",
+      "linguisticComplexity": "Qualified claims, pragmatic stance and evidence limits.",
+      "prompt": "Note the immediate action, the deferred action and the evidence needed.",
+      "rationale": "A sign is immediate. Widening depends on evidence about use.",
+      "certification": {
+        "Cambridge": "Construct practice: note-taking"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-15"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "slots",
+        "slots": [
+          {
+            "label": "Immediate",
+            "accepted": [
+              "a sign",
+              "put up a sign",
+              "sign"
+            ]
+          },
+          {
+            "label": "Deferred",
+            "accepted": [
+              "widening",
+              "widening the path",
+              "widen the path"
+            ]
+          },
+          {
+            "label": "Evidence",
+            "accepted": [
+              "how often people use it",
+              "path usage",
+              "frequency of use"
+            ]
+          }
+        ]
+      },
+      "tier": "practice"
+    },
+    {
+      "id": "listen-16",
+      "title": "Inference · 16",
+      "skill": "inference",
+      "band": "C1",
+      "prerequisites": [],
+      "taskComplexity": "What is the speaker’s position?",
+      "linguisticComplexity": "Qualified claims, pragmatic stance and evidence limits.",
+      "prompt": "What is the speaker’s position?",
+      "rationale": "The speaker values the learning while rejecting the idea that completion alone justifies repeating the procedure.",
+      "certification": {
+        "TOEFL": "Construct practice: inference"
+      },
+      "review": "pending-expert",
+      "references": [
+        "listen-16"
+      ],
+      "acceptedVariants": [],
+      "answer": {
+        "kind": "choice",
+        "correct": "a",
+        "options": [
+          {
+            "id": "b",
+            "label": "Repeat it unchanged because most people finished"
+          },
+          {
+            "id": "c",
+            "label": "Abandon the project entirely"
+          },
+          {
+            "id": "a",
+            "label": "Use what was learned to revise the next attempt"
+          }
+        ]
+      },
+      "tier": "practice"
+    }
+  ]
+}
