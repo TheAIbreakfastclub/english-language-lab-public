@@ -15,7 +15,7 @@
   <header class="masthead">
     <a class="brand-lockup" href="#home"><img src="./docs/assets/ell-mark.svg" width="48" height="48" alt=""><span><strong>English Language Lab</strong><small>INTERACTIVE LANGUAGE STUDIO</small></span></a>
     <button id="motion-toggle" type="button" aria-pressed="false">Play / pause animation</button>
-    <p class="privacy"><span aria-hidden="true"></span> AUDIO STAYS ON THIS DEVICE</p>
+    <p class="privacy"><span aria-hidden="true"></span> ELL RECORDINGS STAY ON THIS DEVICE</p>
   </header>
   <div class="app-shell">
   <aside class="sidebar">
@@ -52,7 +52,7 @@
 <a class="module-tile" href="#certification"><span class="tile-kicker">05 / PREPARE</span><strong>Certification Lab</strong><span>TOEIC · TOEFL · Cambridge · CLES.</span><span class="tile-arrow" aria-hidden="true">↗</span></a>
 <a class="module-tile" href="#progress-panel"><span class="tile-kicker">06 / REFLECT</span><strong>My progress</strong><span>Review local learning evidence.</span><span class="tile-arrow" aria-hidden="true">↗</span></a>
       </div>
-      <p class="pilot-note"><strong>Pilot edition</strong> · No account required. Practice and compare your results locally. Your recordings are not uploaded.</p>
+      <p class="pilot-note"><strong>Pilot edition</strong> · No account required. Practice and compare your results locally. ELL recordings are not uploaded. Optional external voice practice uses the chosen assistant’s own privacy terms.</p>
       <p class="formative-note">Independent formative practice. Working-level recommendations are indicative, not official language certification.</p>
     </section>
     <section id="learning-path" aria-labelledby="adaptive-heading">
@@ -73,7 +73,7 @@
     </section>
     <section class="studio" aria-labelledby="audio-heading">
       <h2 id="audio-heading">Audio workspace</h2>
-      <p>Synthetic references are provisional examples for practice.</p>
+      <p>Fixed synthetic references are retained for controlled listening activities. For more natural spoken practice, <a href="#shadowing">open Connected Voice Studio</a> (Gemini Live).</p>
       <div class="buttons channels"><button id="play" disabled>Play practice reference</button><button id="replay" disabled>Play my recording</button></div>
       <audio id="player" aria-label="Reference or learner recording" controls preload="metadata"></audio>
       <label for="speed">Playback speed</label><select id="speed"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option></select>
@@ -96,6 +96,22 @@
     </section>
     <section id="shadowing" aria-labelledby="shadow-heading">
       <h2 id="shadow-heading">Shadowing Lab</h2>
+      <div id="connected-voice">
+        <h3>Connected Voice Studio</h3>
+        <p>Recommended for natural spoken interaction. Practise with Gemini Live using your own Google account, or choose ChatGPT Voice. No ELL API key is needed.</p>
+        <label for="voice-level">Working level</label>
+        <select id="voice-level"><option>A2</option><option selected>B1</option><option>B2</option><option>C1</option></select>
+        <label for="voice-scenario">Speaking activity</label>
+        <select id="voice-scenario"><option value="conversation">Natural conversation</option><option value="shadowing">Natural listen and repeat</option><option value="interview">Interview simulation</option><option value="pronunciation">Sound contrasts and stress</option></select>
+        <label for="voice-prompt">Your practice instructions</label>
+        <textarea id="voice-prompt" rows="5" readonly>Act as an English conversation coach. Speak naturally and guide a B1 practice conversation using fictional examples. Ask one question at a time. Give formative feedback without grades or certification. Do not request personal data.</textarea>
+        <div class="buttons"><button id="voice-copy" type="button">Copy training instructions</button></div>
+        <div class="buttons"><a class="action-link" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Open Gemini ↗</a><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT Voice alternative ↗</a></div>
+        <p id="voice-status" role="status"></p>
+        <p>Paste the instructions into your assistant and activate voice mode where available. Gemini Live requires the Gemini mobile app and an eligible account. On a computer, use ChatGPT Voice if available.</p>
+        <p class="hint">Optional external service. Audio and conversation data in the external assistant are processed under its own privacy terms. Use fictional information and avoid sharing personal or sensitive data. ELL does not receive your conversation, assign a score to it or record it as a completed local assessment.</p>
+        <p class="hint">The original local listen-and-repeat tools remain available below, without an external account.</p>
+      </div>
       <details><summary>Open listen, repeat and compare</summary><div id="shadowing-lab"></div></details>
     </section>
     <section id="progress-panel" aria-labelledby="progress-heading">
@@ -113,5 +129,6 @@
   </main>
   </div>
 
+  <script type="module" src="./apps/j3-demonstrator/connected-voice.js?v=1"></script>
 </body>
 </html>
