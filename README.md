@@ -29,6 +29,7 @@ Designed for general English in higher education, the lab offers practice activi
 | Audio workspace | Listen to references, record a take, adjust playback speed, and compare recordings. |
 | Listening | Practise gist, detail, inference, segmentation, weak forms, dictation and note-taking. |
 | Shadowing | Listen, repeat, record and compare, with segment loops and progressive transcript assistance. |
+| Connected Voice Studio (optional) | Copy a level-specific speaking scenario into Gemini Live (mobile app) or ChatGPT Voice (where available). No ELL API key. |
 | Certification practice | Work through original mini-sessions, timed practice, structured responses and explanations. |
 | Local progress | Review observed results, assistance, transfer, retention and recommended working bands. |
 | Teacher Studio | Author, validate, preview and exchange versioned CasePacks with reference audio. |
@@ -81,7 +82,7 @@ The development repository and separate Integration SDK include additional resea
 ## Privacy and responsible use
 
 - Microphone access requires permission and a secure browser context (HTTPS or localhost).
-- Audio capture and practice processing are local by design. Tested application flows use same-origin and local blob resources.
+- ELL audio capture and practice processing are local by design. The optional Connected Voice Studio opens an external service chosen by the learner; that service handles its own conversation and audio under its privacy terms. ELL neither sends the conversation nor imports its results.
 - Progress is stored locally in the browser. Raw learner recordings, response text and reflections are excluded from saved progress. Optional teacher draft recovery stores text and metadata; audio must be reattached.
 - CasePack exports contain answers and reference audio. They are not secure examination materials. Only import and share media for which you have the necessary rights.
 - Browser storage can be unavailable or cleared. Export important teaching materials and do not use the prototype for high-stakes assessment.
@@ -98,7 +99,7 @@ The development repository and separate Integration SDK include additional resea
 
 The J9 release report records 63 cumulative Node tests, 10 symbolic alignment scenarios, and Chromium checks of static subpath deployment, storage, keyboard navigation and integration. Physical mobile devices, Firefox/WebKit, screen readers, live Moodle and independent human language validation remain outstanding. No claim of WCAG conformance is made.
 
-All built-in voices are synthetic and pending human review. They do not establish accent diversity or authentic connected speech. See [release notes](docs/RELEASE_NOTES.md) and [evaluation guide](docs/EVALUATION.md).
+All built-in fixed reference voices are synthetic and pending human review. They remain unchanged for controlled listening activities; external conversational speech is an optional alternative for open speaking practice. They do not establish accent diversity or authentic connected speech. See [release notes](docs/RELEASE_NOTES.md) and [evaluation guide](docs/EVALUATION.md).
 
 ## Run locally
 
