@@ -3,7 +3,7 @@ import { profiles, evidenceId } from '../../packages/certification-core/index.js
 import { mountCertification } from './certification.js';
 import { mountShadow } from './shadow.js';
 import { listeningControls, playbackEvidence } from '../../packages/listening-core/index.js';
-import { mountPhoneticsLab } from './lab.js';
+import { mountPhoneticsLab } from './lab.js?v=rc23';
 import { AudioSession, fetchReference } from '../../packages/audio-core/index.js';
 import { isPackV3 } from '../../packages/content-schema/index.js';
 import { createCoordinatedEvidenceStore } from '../../packages/learning-core/coordinated.js';
@@ -15,6 +15,8 @@ function $(id) {
 const player = $('player');
 const audio = new AudioSession(player);
 const selector = $('activity');
+$('begin').disabled = true;
+$('phase').textContent = 'Loading practice activities…';
 const mode = $('mode');
 const fields = $('response-fields');
 const status = $('audio-status');
@@ -217,6 +219,7 @@ function updateButtons() {
 function render(resetFields = true) {
     const phase = session?.phase;
     $('phase').textContent = phase ? phaseMessage[phase] : 'Choose an activity to begin.';
+    $('next').textContent = phase === 'diagnostic' ? 'Continue to listening' : 'Continue';
     $('prompt').textContent = lesson?.prompt ?? '';
     if (resetFields) {
         fields.replaceChildren();
@@ -286,8 +289,8 @@ function launch(item, sourceAttemptId, link) {
 }
 $('begin').addEventListener('click', () => {
     const item = pack?.lessons.find(candidate => candidate.id === selector.value);
-    if (item)
-        launch(item);
+    if (!item) { $('phase').textContent = 'Select an available activity first.'; return; }
+    try { launch(item); } catch (error) { console.error('Practice launch failed', error); $('phase').textContent = 'Unable to start this activity. Reload the page and try again.'; }
 });
 $('next').addEventListener('click', () => {
     const target = session?.phase === 'transfer' && lesson?.transfer;
@@ -514,12 +517,15 @@ try {
     }
     catch { }
     const database = globalThis.indexedDB;
-    evidence = createCoordinatedEvidenceStore(pack.revision, storage, database ? navigator.locks : undefined, database);
-    await evidence.refresh();
+    try { evidence = createCoordinatedEvidenceStore(pack.revision, storage, database ? navigator.locks : undefined, database); }
+    catch (error) { console.warn('Local storage unavailable; using session-only evidence', error); evidence = createCoordinatedEvidenceStore(pack.revision); }
     for (const item of pack.lessons)
         if (item.tier === 'practice')
             selector.add(new Option(item.band + ' · ' + item.title, item.id));
-    renderProgress();
+    $('begin').disabled = selector.options.length === 0;
+    $('phase').textContent = selector.options.length ? 'Select an activity and press Begin activity.' : 'No practice activities available.';
+    void evidence.refresh().then(() => renderProgress()).catch(() => { $('progress-status').textContent = 'Progress storage unavailable. Practice remains available.'; });
+    try { renderProgress(); } catch (error) { console.warn('Progress display unavailable', error); }
 }
 catch {
     $('phase').textContent = 'Could not load the activity pack.';
@@ -582,6 +588,7 @@ function renderLearning() {
     function open(item, source, kind) {
         const link = source && kind ? { row: source, kind } : undefined;
         if (item.profile) {
+            location.hash = 'certification';
             certification.open(item.profile.split(':')[1], link);
             return;
         }
