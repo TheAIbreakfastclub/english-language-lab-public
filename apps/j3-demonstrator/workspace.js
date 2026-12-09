@@ -14,7 +14,19 @@ function render(){
   for (const link of links) { if(link.dataset.view === view) link.setAttribute('aria-current','page'); else link.removeAttribute('aria-current'); }
   if (['phonetics','shadowing','teacher-panel'].includes(view)) document.getElementById(view).querySelector('details').open = true;
 }
-window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0);});
+let previousView = currentView();
+window.addEventListener('hashchange',()=>{
+  const next = currentView();
+  if (next !== previousView && !window.dispatchEvent(new CustomEvent('ell:before-view',{cancelable:true}))) {
+    history.replaceState(null,'','#'+previousView);
+    return;
+  }
+  previousView=next;
+  render();
+  const notice=document.getElementById('startup-status');
+  if(notice && notice.textContent.startsWith('Finish or cancel'))notice.hidden=true;
+  window.scrollTo(0,0);
+});
 new MutationObserver(render).observe(document.getElementById('stop'),{attributes:true,attributeFilter:['disabled']});
 render();
 
@@ -23,8 +35,8 @@ const canvas = document.getElementById('sound-scene');
 const ctx = canvas.getContext('2d');
 const toggle = document.getElementById('motion-toggle');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-let enabled = false, frame = 0, angle = -0.5;
-try { enabled = localStorage.getItem('ell:motion') === 'on'; } catch {}
+let enabled = true, frame = 0, angle = -0.5;
+try { enabled = localStorage.getItem('ell:motion') !== 'off'; } catch {}
 function draw(t) {
   if (!ctx) return;
   const W=canvas.width,H=canvas.height;
