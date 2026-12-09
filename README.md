@@ -1,18 +1,18 @@
-<div align="center">
-
 <img src="docs/assets/ell-banner.svg" alt="English Language Lab — Listen closely. Speak clearly." width="100%">
 
 # English Language Lab
 
+**[Open the interactive laboratory →](https://theaibreakfastclub.github.io/english-language-lab-public/?v=rc23)**
+
+
 **A browser-based learning laboratory for English pronunciation, listening and formative certification preparation.**
 
-![Release candidate](https://img.shields.io/badge/release-1.1.0--rc.1-51424f) ![General English](https://img.shields.io/badge/General%20English-A2%E2%80%93C1-786029) ![Local first](https://img.shields.io/badge/audio-local%20first-53723d) ![Status](https://img.shields.io/badge/status-controlled%20evaluation-c28b40)
+![Release candidate](https://img.shields.io/badge/release-RC2.3-51424f) ![General English](https://img.shields.io/badge/General%20English-A2%E2%80%93C1-786029) ![Local first](https://img.shields.io/badge/audio-local%20first-53723d) ![Status](https://img.shields.io/badge/status-controlled%20evaluation-c28b40)
 
 [**Launch the lab**](https://theaibreakfastclub.github.io/english-language-lab-public/) · [Learning design](#learning-design) · [Release status](#release-status) · [Run locally](#run-locally)
 
-</div>
 
-> **Experimental release candidate.** For formative practice and controlled evaluation, not an official language assessment, secure exam or validated proficiency test. The live link becomes available once GitHub Pages is enabled.
+> **Experimental release candidate.** For formative practice and controlled evaluation, not an official language assessment, secure exam or validated proficiency test. RC2.3 is intended for a small voluntary pilot. Browser and device validation remains in progress.
 
 ## Why English Language Lab?
 
@@ -117,3 +117,10 @@ Feedback on usability, linguistic content and device compatibility is welcome. P
 Built within **The AI Breakfast Club** research and development portfolio, at the intersection of applied linguistics, educational technology and browser-based speech tools.
 
 The original project has not yet been assigned a public open-source license. Public access to this test distribution does not grant additional reuse rights. Third-party notices and reference-audio provenance remain in the relevant `content/*/reference/` directories. See [provenance](docs/PROVENANCE.md).
+
+
+## RC2.3 pilot workspace
+
+The public distribution retains the RC1 learning engines with a new modular interface, original ELL logo, projected 3D signal illustration, optional animation, independent module startup and non-blocking evidence storage. Use the root entry point for the current interface. The 3D illustration is procedural, not measured speech. The original source tests apply to the underlying RC1 engines; the new browser interface still requires smoke testing on real devices.
+
+[Voluntary pilot checklist](docs/PILOT_CHECKLIST.md). This is a formative practice resource, never an official certification or an empirically calibrated language proficiency assessment.
