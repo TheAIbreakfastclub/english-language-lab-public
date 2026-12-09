@@ -7,7 +7,7 @@ export function mountPhoneticsLab(host, canRecord, publish) {
         return node;
     }
     const diagrams = element('img');
-    diagrams.src = './lab-diagrams.svg';
+    diagrams.src = new URL('./lab-diagrams.svg', import.meta.url).href;
     diagrams.alt = 'Schematic airflow, vocal-fold vibration, vowel quality and syllable prominence. Each contrast has a text explanation.';
     diagrams.className = 'contrast-guide';
     host.append(diagrams, element('p', 'Synthetic practice audio. Diagrams and instructions are pending human phonetic review.'));
