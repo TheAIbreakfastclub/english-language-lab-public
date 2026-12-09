@@ -4,21 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; media-src blob:; base-uri 'none'; form-action 'none'">
-  <title>English Language Lab</title>
+  <title>English Language Lab | Interactive Language Studio</title>
+  <link rel="icon" type="image/svg+xml" href="./docs/assets/ell-mark.svg">
   <link rel="stylesheet" href="./apps/j3-demonstrator/style.css">
-  <script type="module" src="./apps/j3-demonstrator/main.js"></script>
-  <link rel="stylesheet" href="./apps/j3-demonstrator/workspace.css?v=3">
-  <script type="module" src="./apps/j3-demonstrator/workspace.js?v=3"></script>
+  <link rel="stylesheet" href="./apps/j3-demonstrator/workspace.css?v=rc23">
+  <script type="module" src="./apps/j3-demonstrator/bootstrap.js?v=rc23"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to learning activities</a>
   <header class="masthead">
-    <strong class="wordmark"><span aria-hidden="true">◈</span> English Language Lab</strong>
+    <a class="brand-lockup" href="#home"><img src="./docs/assets/ell-mark.svg" width="48" height="48" alt=""><span><strong>English Language Lab</strong><small>INTERACTIVE LANGUAGE STUDIO</small></span></a>
+    <button id="motion-toggle" type="button" aria-pressed="false">Play animation</button>
     <p class="privacy"><span aria-hidden="true"></span> AUDIO STAYS ON THIS DEVICE</p>
   </header>
   <div class="app-shell">
   <aside class="sidebar">
-    <div class="sidebar-title">THE LANGUAGE LAB <small>WORKSPACE / RC2.1</small></div>
+    <div class="sidebar-title">THE LANGUAGE LAB <small>WORKSPACE / RC2.3</small></div>
     <nav class="lab-nav" aria-label="Laboratory sections">
     <a href="#home" data-view="home"><span class="nav-index">01</span>Overview</a>
 <a href="#learning-path" data-view="learning-path"><span class="nav-index">02</span>Learning path</a>
@@ -33,13 +34,14 @@
     <div class="sidebar-note">GENERAL ENGLISH · A2–C1<br>Formative practice only</div>
   </aside>
   <main id="main">
+    <div id="startup-status" role="status" hidden></div>
     <section id="home" class="overview" aria-labelledby="home-heading">
-      <div class="dashboard-kicker">YOUR LANGUAGE WORKSPACE <span>RC2.1</span></div>
+      <div class="dashboard-kicker">YOUR LANGUAGE WORKSPACE <span>RC2.3</span></div>
       <div class="hero">
         <div><p class="eyebrow">LISTEN / EXPLORE / PRACTISE</p><h1 id="home-heading">Listen closely.<br><em>Speak clearly.</em></h1>
         <p>Explore English sounds, train your ear and build confidence at your own pace.</p>
         <a class="action-link" href="#learning-path">Start your learning path <span aria-hidden="true">→</span></a></div>
-        <div class="signal-art" aria-hidden="true"><div class="signal-ring"></div><div class="signal-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="signal-label">ILLUSTRATIVE SOUND WAVE</span></div>
+        <div class="visual-stage"><canvas id="sound-scene" width="720" height="480" aria-label="Illustrative three-dimensional sound wave"></canvas><div class="visual-caption"><span>01 / ACOUSTIC EXPLORATION</span><span>3D SIGNAL STUDY</span></div><p class="scene-note">Illustrative animation, not a microphone measurement.</p></div>
       </div>
       <h2>Choose your lab</h2>
       <div class="module-grid">
@@ -50,6 +52,7 @@
 <a class="module-tile" href="#certification"><span class="tile-kicker">05 / PREPARE</span><strong>Certification Lab</strong><span>TOEIC · TOEFL · Cambridge · CLES.</span><span class="tile-arrow" aria-hidden="true">↗</span></a>
 <a class="module-tile" href="#progress-panel"><span class="tile-kicker">06 / REFLECT</span><strong>My progress</strong><span>Review local learning evidence.</span><span class="tile-arrow" aria-hidden="true">↗</span></a>
       </div>
+      <p class="pilot-note"><strong>Pilot edition</strong> · No account required. Practice and compare your results locally. Your recordings are not uploaded.</p>
       <p class="formative-note">Independent formative practice. Working-level recommendations are indicative, not official language certification.</p>
     </section>
     <section id="learning-path" aria-labelledby="adaptive-heading">
@@ -60,8 +63,8 @@
       <p>Independent practice. This application does not provide a secure examination environment.</p>
       <label for="activity">Activity</label><select id="activity"></select>
       <label for="mode">Mode</label><select id="mode"><option value="practice">Practice with assistance</option><option value="assessment">Self-check without transcript before answering</option></select>
-      <div class="buttons"><button id="begin">Begin activity</button><button id="skip" disabled>Skip attempt</button></div>
-      <p class="hint" id="phase" role="status">Choose an activity to begin.</p>
+      <div class="buttons"><button id="begin" disabled>Begin activity</button><button id="skip" disabled>Skip attempt</button></div>
+      <p class="hint" id="phase" role="status">Loading practice activities…</p>
       <p id="prompt"></p>
       <div id="response-fields"></div>
       <div class="buttons"><button id="submit" hidden>Submit response</button><button id="next" hidden>Continue</button><button id="assist" disabled>Show transcript / use assistance</button></div>
@@ -109,6 +112,6 @@
     </section>
   </main>
   </div>
-  <script type="module" src="./apps/j3-demonstrator/teacher.js"></script>
+
 </body>
 </html>
