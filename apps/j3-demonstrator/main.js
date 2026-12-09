@@ -72,6 +72,13 @@ const shadow = mountShadow($('shadowing-lab'), () => !recording && !phoneticsLab
 const certification = mountCertification($('certification-lab'), () => evidence?.records() ?? [], rows => {
     persist(evidence?.recordBatch(rows));
 }, () => !recording && !shadow.isRecording() && !phoneticsLab.isRecording());
+window.addEventListener('ell:before-view', event => {
+    if (recording || shadow.isRecording() || phoneticsLab.isRecording() || certification.isRecording()) {
+        event.preventDefault();
+        const notice = document.getElementById('startup-status');
+        if (notice) { notice.hidden = false; notice.textContent = 'Finish or cancel the current recording before switching workspaces.'; }
+    }
+});
 const phaseMessage = {
     diagnostic: 'Read the task and continue to listening.', perception: 'Play the reference all the way through.',
     response: 'Submit your answer.', correction: 'Read the result, then continue for the explanation.',
@@ -280,6 +287,8 @@ function launch(item, sourceAttemptId, link) {
     playTicket = undefined;
     listening = policies[item.id] ? listeningControls(policies[item.id], mode.value === 'assessment') : undefined;
     lesson = item;
+    if (!Array.from(selector.options).some(option => option.value === item.id) && item.tier === 'practice')
+        selector.add(new Option(item.band + ' · ' + item.title, item.id));
     selector.value = item.id;
     const seed = crypto.getRandomValues(new Uint32Array(1))[0];
     session = startSession(item, mode.value === 'assessment' ? 'assessment' : 'practice', seed, crypto.randomUUID(), sourceAttemptId);
@@ -551,8 +560,11 @@ try {
     pack.references.push(...data.references.filter(ref => !pack.references.some(original => original.id === ref.id)));
     pack.lessons.push(...data.lessons);
     const control = $('listen-choice');
-    for (const item of data.lessons)
+    for (const item of data.lessons) {
         control.add(new Option(item.band + ' · ' + item.title, item.id));
+        if (item.tier === 'practice' && !Array.from(selector.options).some(option => option.value === item.id))
+            selector.add(new Option(item.band + ' · ' + item.title, item.id));
+    }
     $('launch-listening').disabled = false;
 }
 catch {
