@@ -40,19 +40,32 @@ try { enabled = localStorage.getItem('ell:motion') !== 'off'; } catch {}
 function draw(t) {
   if (!ctx) return;
   const W=canvas.width,H=canvas.height;
-  ctx.clearRect(0,0,W,H);
-  const bg=ctx.createRadialGradient(W*.5,H*.42,0,W*.5,H*.45,W*.65);
-  bg.addColorStop(0,'#274b65');bg.addColorStop(1,'#0e2035');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
-  function project(x,y,z){const a=angle, X=x*Math.cos(a)-z*Math.sin(a),Z=x*Math.sin(a)+z*Math.cos(a);const Y=y*Math.cos(.53)-Z*Math.sin(.53),D=y*Math.sin(.53)+Z*Math.cos(.53);const s=560/(680+D);return [W*.5+X*s,H*.48-Y*s];}
-  function line(points,color,width){ctx.beginPath();points.forEach((p,i)=>{const [x,y]=project(...p);if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)});ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();}
-  for(let z=-180;z<=180;z+=30)line([[-300,-105,z],[300,-105,z]],'#64839b35',1);
-  for(let x=-300;x<=300;x+=30)line([[x,-105,-180],[x,-105,180]],'#64839b35',1);
-  for(let k=0;k<23;k++){const z=-165+k*15;const points=[];for(let j=0;j<=96;j++){const x=-295+j*590/96;const env=Math.exp(-Math.pow(x/210,2));const y=env*(75*Math.sin(x*.035-t+z*.013)+22*Math.sin(x*.077+t*.7))*Math.exp(-Math.pow(z/180,2));points.push([x,y,z]);}line(points,k%5===0?'#ffb4c7b0':'#bdf796'+(k>14?'d0':'70'),k%5===0?2.2:1.4);}
-  ctx.fillStyle='#b8cede';ctx.font='13px monospace';ctx.fillText('ELL / SIGNAL SPACE',23,30);ctx.fillText('TIME   ×   AMPLITUDE',23,H-23);
+  const bg=ctx.createRadialGradient(W*.61,H*.35,0,W*.5,H*.5,W*.75);
+  bg.addColorStop(0,'#2c5960');bg.addColorStop(.55,'#132f43');bg.addColorStop(1,'#081622');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+  const a=angle+.12*Math.sin(t*.30),c=Math.cos(a),s=Math.sin(a),ct=Math.cos(.63),st=Math.sin(.63);
+  function project(x,y,z){const X=x*c-z*s,Z=x*s+z*c,Y=y*ct-Z*st,D=y*st+Z*ct,scale=650/(780+D);return [W*.5+X*scale,H*.51-Y*scale];}
+  function path(points){ctx.beginPath();points.forEach((p,i)=>{const q=project(...p);if(i===0)ctx.moveTo(...q);else ctx.lineTo(...q)});}
+  function line(points,color,width){path(points);ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();}
+  for(let z=-210;z<=210;z+=30)line([[-325,-112,z],[325,-112,z]],'#82b6bb22',1);
+  for(let x=-325;x<=325;x+=35)line([[x,-112,-210],[x,-112,210]],'#82b6bb22',1);
+  for(let z=-150;z<=150;z+=50){const p=project(0,-112,z);ctx.beginPath();ctx.ellipse(p[0],p[1],115,18,0,0,Math.PI*2);ctx.strokeStyle='#93c4bd15';ctx.stroke();}
+  function height(x,z){const env=Math.exp(-Math.pow(x/235,2)-Math.pow(z/180,2));return env*(83*Math.sin(x*.027-t+z*.017)+28*Math.sin(x*.062+t*.64-z*.009));}
+  const mesh=[];
+  for(let k=0;k<=24;k++){const z=-180+k*15;const pts=[];for(let j=0;j<=80;j++){const x=-310+j*620/80;pts.push([x,height(x,z),z]);}mesh.push(pts);}
+  // Translucent surface strips, with highlighted ridges and depth fading.
+  for(let k=mesh.length-2;k>=0;k--){const pts=mesh[k].concat([...mesh[k+1]].reverse());path(pts);ctx.closePath();ctx.fillStyle=k%4===0?'#84dbc918':'#76b8b510';ctx.fill();}
+  for(let k=mesh.length-1;k>=0;k--){const bright=k%4===0;ctx.shadowColor=bright?'#9fe0cd':'transparent';ctx.shadowBlur=bright?8:0;line(mesh[k],bright?'#c2f0db':'#76b8b48c',bright?2.3:1.05);}
+  ctx.shadowBlur=0;
+  const trace=[];for(let j=0;j<=100;j++){const x=-310+j*620/100;trace.push([x,height(x,0)+5,0]);}
+  ctx.shadowColor='#efcc93';ctx.shadowBlur=13;line(trace,'#f3d9a1',3);ctx.shadowBlur=0;
+  ctx.font='600 12px monospace';ctx.fillStyle='#bad6d3';ctx.fillText('ELL / SIGNAL SPACE',24,30);
+  ctx.fillStyle='#e7c58c';ctx.fillText('CONCEPTUAL WAVE FIELD',24,H-25);
+  ctx.textAlign='right';ctx.fillStyle='#8eb1bb';ctx.fillText('01 / ACOUSTICS',W-24,H-25);ctx.textAlign='left';
 }
-let lastFrame=0;
+let lastFrame=0,sceneVisible=true;
 function tick(ms){if(ms-lastFrame>32){draw(ms*.002);lastFrame=ms;}frame=requestAnimationFrame(tick);}
-function sync(){cancelAnimationFrame(frame);frame=0;const active=enabled&&!reduced.matches&&!!ctx;toggle.textContent=active?'Pause animation':'Play animation';toggle.setAttribute('aria-pressed',String(active));toggle.disabled=reduced.matches||!ctx;if(active&&!document.hidden&&currentView()==='home')frame=requestAnimationFrame(tick);else draw(0);}
+function sync(){cancelAnimationFrame(frame);frame=0;const active=enabled&&!reduced.matches&&!!ctx;toggle.textContent=active?'Pause animation':'Play animation';toggle.setAttribute('aria-pressed',String(active));toggle.disabled=reduced.matches||!ctx;if(active&&sceneVisible&&!document.hidden&&currentView()==='home')frame=requestAnimationFrame(tick);else draw(0);}
 toggle.addEventListener('click',()=>{enabled=!enabled;try{localStorage.setItem('ell:motion',enabled?'on':'off')}catch{}sync()});
 canvas.addEventListener('pointermove',e=>{if(!enabled||reduced.matches)return;const r=canvas.getBoundingClientRect();angle=-.5+(e.clientX-r.left)/r.width*.8;});
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{sceneVisible=es.some(e=>e.isIntersecting);sync();}).observe(canvas);
 window.addEventListener('hashchange',sync);document.addEventListener('visibilitychange',sync);if(reduced.addEventListener)reduced.addEventListener('change',sync);sync();
